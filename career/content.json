@@ -56,8 +56,8 @@
   "zh": "关于我"
  },
  "about_1": {
-  "en": "<p style=\"margin-top:0\"><span>I have experience in economic analysis training and industry research delivery: I have worked at the AI Division of the China Economic Information Service under Xinhua News Agency and the East China Branch of the China Academy of Information and Communications Technology (CAICT) on low-level data collection and organization, updating industry dynamic information, and writing </span><span>industry research reports</span><span>, using AI to assist in product page development.</span></p>",
-  "zh": "<p style=\"margin-top:0\">我兼具经济学的分析训练与产业研究的交付经验：曾在新华社旗下中国经济信息社和信通院华东分院AI事业部进行底层数据搜集整理、产业动态信息更新、<span>产业研究报告撰写</span><span>等研究工作，并用 AI 辅助完成产品页面开发。</span></p>"
+  "en": "<p style=\"margin-top:0\"><span>I have experience in economic analysis training and industry research delivery: I have worked at the international department of China Economic Information Service under Xinhua News Agency and&nbsp;</span><span style=\"font-size: 1rem;\">&nbsp;</span><span style=\"font-size: 1rem;\">the AI&nbsp;</span>department<span style=\"font-size: 1rem;\">&nbsp;of</span><span style=\"font-size: 1rem;\">&nbsp;&nbsp;</span><span style=\"font-size: 1rem;\">the East China Branch of the China Academy of Information and Communications Technology (CAICT) on low-level data collection and organization, updating industry dynamic information, and writing </span><span style=\"font-size: 1rem;\">industry research reports</span><span style=\"font-size: 1rem;\">, using AI to assist in product page development.</span></p>",
+  "zh": "<p style=\"margin-top:0\">我兼具经济学的分析训练与产业研究的交付经验：曾在新华社旗下中国经济信息社国际事业部和信通院华东分院人工智能部进行底层数据搜集整理、产业动态信息更新、<span>产业研究报告撰写</span><span>等研究工作，并用 AI 辅助完成产品页面开发。</span></p>"
  },
  "s1": {
   "en": "<b>Quantitative &amp; causal analysis</b>\n        <p class=\"desc\">Stata (DID / IV / event study / PSM / CSDID) · Python</p>",
@@ -96,8 +96,8 @@
   "zh": "实践经历"
  },
  "e1_head": {
-  "en": "<strong>Data Product Intern — China Economic Information Service (Xinhua News Agency)</strong><span class=\"when\">2026.06 – Present</span>",
-  "zh": "<strong>数据产品实习生 —— 中国经济信息社（新华社）</strong><span class=\"when\">2026.06 – 至今</span>"
+  "en": "<strong>Data Product Intern — International&nbsp; Department, China Economic Information Service (Xinhua News Agency)</strong><span class=\"when\">2026.06 – 2026.09</span>",
+  "zh": "<strong>数据产品实习生 —— 中国经济信息社（新华社）· 国际事业部</strong><span class=\"when\">2026.06 – 至今</span>"
  },
  "e1_b": {
   "en": "<li>Wrote multidimensional country <b>industry research reports</b></li><li>Built a <b>foundational database for country-specific risk assessment products</b></li><li>Retrieved and summarized country-specific industry trends to support data product updates</li><li>Generated HTML samples of data products (AI tool assistance)</li>",
@@ -105,7 +105,7 @@
  },
  "e2_head": {
   "en": "<strong>Industry Research Intern — AI Department, CAICT East China Branch</strong><span class=\"when\">2024.03 – 2024.08</span>",
-  "zh": "<strong>产业研究实习生 —— 中国信通院华东分院·人工智能部</strong><span class=\"when\">2024.03 – 2024.08</span>"
+  "zh": "<strong>产业研究实习生 —— 中国信通院华东分院 · 人工智能部</strong><span class=\"when\">2024.03 – 2024.08</span>"
  },
  "e2_b": {
   "en": "<li>Co-authored the intelligent-computing talent chapter of the <em>Huawei–CAICT White Paper</em> (tracking AI / large-model industry &amp; talent trends)</li>\n        <li>Drafted the data-infrastructure terminology of the <em>Shanghai New Infrastructure Handbook</em>; consolidated the Yangtze River Delta Digital Economy Work Plan (2023) outcomes report</li>",
@@ -132,8 +132,8 @@
   "zh": "开发区政策、产业集聚与居民收入：来自中国的证据"
  },
  "b_jrs": {
-  "en": "R&amp;R · JRS",
-  "zh": "修改再审 · JRS"
+  "en": "Revised &amp; Submitting",
+  "zh": "修改在投中"
  },
  "p1_q": {
   "en": "When local governments attract firms into development zones with tax preferences rather than genuine market agglomeration,\n          do <em>households</em> end up paying for the expansion of industry? This paper says yes.",
@@ -280,16 +280,16 @@
   "zh": "<b>AI 应用</b><p class=\"desc\">生成式AI与提示词工程 · Agent/Skill 工作流 · AI 辅助页面开发（HTML）· 快速上手新工具</p>"
  },
  "sk4": {
-  "en": "<b>Writing</b><p class=\"desc\">Bilingual (EN/CN) research writing · 2 papers under revision · 1 working paper&nbsp;</p>",
-  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 2 篇论文修改再审中 · 1篇工作论文进行中</p>"
+  "en": "<b>Writing</b><p class=\"desc\">Bilingual (EN/CN) research writing · 1 paper revised &amp; resubmit · 1 paper revised &amp; submitting</p>",
+  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 1 篇论文修改再审中 ·&nbsp; 1 篇论文修改后在投中</p>"
  },
  "sec_docs": {
   "en": "CV &amp; Contact",
   "zh": "简历与联系"
  },
  "doc_a": {
-  "en": "<a href=\"assets/resumes/Resume_EN.pdf?v=718f8eb1\" download=\"\">resume (English)</a> · <a href=\"assets/resumes/Resume_CN.pdf?v=b8df3a31\" download=\"\">resume (Chinese)</a>",
-  "zh": "<a href=\"assets/resumes/Resume_EN.pdf?v=718f8eb1\" download=\"\">英文简历</a> · <a href=\"assets/resumes/Resume_CN.pdf?v=b8df3a31\" download=\"\">中文简历</a>"
+  "en": "<a href=\"assets/resumes/Resume_EN.pdf?v=718f8eb1\" download=\"\">resume (English)</a> · <a href=\"assets/resumes/Resume_CN.pdf?v=4287ccaf\" download=\"\">resume (Chinese)</a>",
+  "zh": "<a href=\"assets/resumes/Resume_EN.pdf?v=718f8eb1\" download=\"\">英文简历</a> · <a href=\"assets/resumes/Resume_CN.pdf?v=4287ccaf\" download=\"\">中文简历</a>"
  },
  "doc_b": {
   "en": "<a href=\"assets/resumes/Cover_Letter_EN.pdf?v=ad508094\" download=\"\">cover letter (English)</a>",
