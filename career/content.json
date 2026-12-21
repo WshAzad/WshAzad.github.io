@@ -172,8 +172,8 @@
   "zh": "修改再审 · HSSC"
  },
  "p2_t": {
-  "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities ↗",
-  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割 ↗"
+  "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities",
+  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割"
  },
  "p2_meta": {
   "en": "<div class=\"mi\"><span class=\"lab\">data</span>226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)</div><div class=\"mi\"><span class=\"lab\">design</span>TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div>",
