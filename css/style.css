@@ -149,6 +149,11 @@ section { padding-top: 1.4rem; }
 .p-top .title { font-weight: 600; cursor: pointer; }
 .p-top .title:hover { color: var(--accent); }
 .p-top a.title:hover { text-decoration: underline; }
+.p-top .title[data-expand]::after {
+  content: "▾"; display: inline-block; margin-left: .35rem;
+  font-size: .8em; color: var(--muted); transition: transform .25s ease;
+}
+.paper.open .title[data-expand]::after { transform: rotate(180deg); }
 .desc { margin: .5rem 0 .2rem; font-size: .95rem; }
 .abstract { margin: .4rem 0 0; font-size: .92rem; color: var(--muted); padding-top: .55rem; border-top: 1px dashed var(--rule); }
 .p-meta { margin-top: .45rem; font-size: .82rem; }
@@ -162,6 +167,7 @@ section { padding-top: 1.4rem; }
 .badge.wp { color: var(--wp-fg); background: var(--wp-bg); border: 1px solid var(--wp-bd); }
 .badge.award { color: var(--aw-fg); background: var(--aw-bg); border: 1px solid var(--aw-bd); }
 .phd p { margin-bottom: 0; }
+:lang(zh) .sec-title { letter-spacing: .02em; font-variant: normal; }
 
 /* ============ Items ============ */
 .item .head { display: flex; justify-content: space-between; gap: 1rem; }

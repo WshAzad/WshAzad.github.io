@@ -117,15 +117,23 @@ export function buildContentFile() {
   for (const k of keysIn(html)) {
     const r = splitAtKey(html, k);
     if (!r) { console.warn('skip(not found):', k); continue; }
-    content[k] = { en: r.content, zh: zh[k] ?? '' };
+    content[k] = { en: r.content.trim(), zh: zh[k] ?? '' };
   }
   writeFileSync(CONTENT, JSON.stringify(content, null, 1) + '\n');
-  // 模板 = 每处内容替换为哨兵
+  // 模板 = 每处内容替换为哨兵。
+  // 必须在该元素内部就地切（r.prefix + … + r.suffix）：
+  // tpl.replace(r.content, …) 命中的是全文第一处相同文字，而 nav、h2、<title>、meta、
+  // 结构注释里常常都说 "Research"/"Education"，哨兵会被种到错误位置
+  // （历史事故：模板缺哨兵、改 key 却改到 <title> 上去）。
   let tpl = html;
   for (const k of Object.keys(content)) {
     const r = splitAtKey(tpl, k);
     if (!r) continue;
-    tpl = tpl.replace(r.content, sentinel(k));
+    if (r.suffix === '') { console.warn('seed: 找不到闭合标签，跳过', k); continue; }
+    const raw = r.content;
+    const lead = (raw.match(/^\s*/) || [''])[0];
+    const trail = (raw.match(/\s*$/) || [''])[0];
+    tpl = r.prefix + lead + sentinel(k) + trail + r.suffix;
   }
   writeFileSync(TEMPLATE, tpl);
   console.log(`content.json: ${Object.keys(content).length} keys; template.html 已生成`);

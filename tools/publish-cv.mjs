@@ -2,7 +2,7 @@
 // ============================================================
 // publish-cv.mjs — 研究主页「⬇ CV (PDF)」自动同步（学术 CV 专用小链路）
 //
-//   源：  ~/Desktop/CV/Wang_Shuhan_CV_Research.pdf   （.tex 在编辑器保存时已编译）
+//   源：  ~/Desktop/CV/CV_Shuhan WANG.pdf   （.tex 在编辑器保存时已编译）
 //   上线：https://wshazad.github.io/assets/CV_Wang_Shuhan.pdf   ← 站点文件名固定，外链不破
 //
 //   一条命令走完 7 步：
@@ -75,8 +75,8 @@ const PAGES = "https://wshazad.github.io";
 const REMOTE = { name: "origin", branch: "main" };
 
 const SRC = {
-  tex: join(CV, "Wang_Shuhan_CV_Research.tex"),
-  pdf: join(CV, "Wang_Shuhan_CV_Research.pdf"),
+  tex: join(CV, "CV_Shuhan WANG.tex"),
+  pdf: join(CV, "CV_Shuhan WANG.pdf"),
 };
 const DST = "assets/CV_Wang_Shuhan.pdf"; // 站点上的公开路径（保持旧名，已有外链不破）
 const LINK_NAME = "CV_Wang_Shuhan.pdf"; // 链接里出现的形式
@@ -242,7 +242,7 @@ if (opts.compile) {
 const srcMd5 = md5(SRC.pdf);
 ok(`md5=${srcMd5.slice(0, 8)}`);
 if (existsSync(SRC.tex) && statSync(SRC.tex).mtimeMs > statSync(SRC.pdf).mtimeMs + 1000) {
-  warn("Wang_Shuhan_CV_Research.tex 比 PDF 新 → .tex 里的改动还没编译，上线的是现有 PDF（要脚本代劳加 --compile）");
+  warn(`${basenameOf(SRC.tex)} 比 PDF 新 → .tex 里的改动还没编译，上线的是现有 PDF（要脚本代劳加 --compile）`);
 }
 
 // ---------------- 2. 要不要动 ----------------

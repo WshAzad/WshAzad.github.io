@@ -111,14 +111,49 @@ const die = (s) => {
   process.exit(1);
 };
 
-function git(args, cwd = SITE, allowFail = false) {
-  const r = spawnSync("git", ["-C", cwd, ...args], {
+// 连点两次「发布简历.command」= 两个发布同时往 CV 仓库提交，必撞 index.lock
+// （2026-12-02 就这样死过一次）。启动前看一眼有没有别的实例在跑。
+{
+  const mine = String(process.pid);
+  const ps = spawnSync("ps", ["-eo", "pid=,comm=,command="], {
     encoding: "utf8",
-    maxBuffer: 1 << 24,
   });
-  const out = (r.stdout || "") + (r.stderr || "");
-  if (r.status !== 0 && !allowFail) die(`git ${args.join(" ")} 失败：\n${out}`);
-  return out.trim();
+  const busy = (ps.stdout || "")
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => {
+      const m = l.match(/^(\d+)\s+(\S+)\s+(.*)$/); // pid comm command
+      return (
+        m &&
+        m[1] !== mine &&
+        m[2].endsWith("node") &&
+        /publish-resume\.mjs/.test(m[3])
+      ); // bash -c 包装不算
+    });
+  if (busy.length)
+    die(
+      `已经有一个发布在跑，不重复启动：\n  ${busy[0]}\n  等它结束再双击（或在那个窗口按 Ctrl+C）。`,
+    );
+}
+
+const sleepSync = (ms) =>
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+
+function git(args, cwd = SITE, allowFail = false) {
+  for (let i = 0; ; i++) {
+    const r = spawnSync("git", ["-C", cwd, ...args], {
+      encoding: "utf8",
+      maxBuffer: 1 << 24,
+    });
+    const out = (r.stdout || "") + (r.stderr || "");
+    if (r.status === 0 || allowFail) return out.trim();
+    // 撞 index.lock（VS Code 源代码管理面板正在动这个仓库）→ 等它释放再试
+    if (out.includes("index.lock") && i < 6) {
+      sleepSync(1500);
+      continue;
+    }
+    die(`git ${args.join(" ")} 失败：\n${out}`);
+  }
 }
 function md5(file) {
   return createHash("md5").update(readFileSync(file)).digest("hex");
@@ -280,8 +315,8 @@ for (const j of JOBS) {
 }
 
 // ---------------- 2. CV 仓库提交 ----------------
-step(2, "提交源码仓库（只提交这 4 个文件）");
 const cvPaths = JOBS.flatMap((j) => [j.tex, j.pdf]);
+step(2, `提交源码仓库（只提交这 ${cvPaths.length} 个文件）`);
 {
   const dirty = git(["status", "--porcelain", "--", ...cvPaths], CV);
   const others =
