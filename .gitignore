@@ -9,3 +9,4 @@ _site/
 tools/.publish-cv.log
 tools/.publish-cv.lock/
 tools/.publish-cv.paused
+_review/
