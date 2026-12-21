@@ -8,12 +8,12 @@
   name="description"
   content="Shuhan Wang — M.A. in Applied Economics (ECUST). Data analysis, industry & policy research, AI-assisted delivery. Looking for analyst / industry-research / data-product roles."
 />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b23b2c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='600' fill='%23f6f6f2' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1526'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23d9a05b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css" />
 <link rel="stylesheet" href="css/theme.css" />
 </head>
 <body>
-<header class="nav" id="nav">
+<header class="nav solid" id="nav">
   <div class="nav-inner">
     <a href="#top" class="brand">Shuhan&nbsp;WANG</a>
     <nav class="nav-links" id="navLinks">
@@ -33,18 +33,18 @@
 </header>
 
 <main class="wrap" id="top">
-  <!-- ============ Hero ============ -->
-  <section class="hero solo">
-    <div class="hero-left" data-reveal>
-      <div class="hero-id">
+  <!-- ============ Hero（浅色求职版） ============ -->
+  <section class="hero light">
+    <div class="hero-inner">
+      <div class="hero-id" data-reveal>
         <div class="hero-photo"><img src="../assets/photo.png" alt="Photo of Shuhan Wang" class="photo" /></div>
         <div class="hero-name">
           <h1 data-i18n="h1">Shuhan WANG</h1>
           <p class="role" data-i18n="hero_role">M.A. in Applied Economics (ECUST, exp. Mar 2027) · Job-seeking: Industry Research</p>
         </div>
       </div>
-      <p class="hero-dir" data-i18n="hero_int">Economic analysis meets applied AI — causal inference in Stata/Python · multi-country industry reports · AI-assisted product delivery</p>
-      <div class="contact">
+      <p class="hero-dir" data-reveal data-i18n="hero_int">Economic analysis meets applied AI — causal inference in Stata/Python · multi-country industry reports · AI-assisted product delivery</p>
+      <div class="contact" data-reveal>
         <a class="chip" id="emailChip" href="mailto:20003003@mail.ecust.edu.cn" data-i18n="contact_email">✉ 20003003@mail.ecust.edu.cn</a>
         <a class="chip" href="assets/resumes/Resume_EN.pdf?v=70d3a8a2" download data-i18n="dl_en">⬇ Resume (EN)</a>
         <a class="chip" href="assets/resumes/Resume_CN.pdf?v=bc472593" download data-i18n="dl_cn">⬇ Resume (Chinese)</a>
@@ -116,44 +116,51 @@
     <div class="item card" data-reveal data-i18n="res_intro"><p style="margin:0">Under the guidance of my supervisor, I completed the research process from data collection and model construction to thesis writing, producing two academic papers, which are now in the revision and resubmission stage; and I independently conducted a working paper about Gen AI now.</p></div>
 
     <article class="paper" data-reveal>
-      <aside class="rail">
-        <span class="badge rr" data-i18n="b_jrs">Revised &amp; Submitting · JRS</span>
-        <div class="s-meta" data-i18n="p1_meta"><div><span class="lab">data</span>2000–2017 county panel · 2,598 provincial+ zones · 4,455 county-year observations</div><div><span class="lab">design</span>Staggered DID → CSDID · PSM · event study · Oster δ</div></div>
-      </aside>
-      <div class="paper-main">
-        <div class="p-top"><span class="title" data-i18n="p1_t">Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China</span></div>
-        <p class="question" data-i18n="p1_q">When local governments attract firms into development zones with tax preferences rather than genuine market agglomeration,
-          do <em>households</em> end up paying for the expansion of industry? This paper says yes.</p>
-        <div class="figs two">
-          <figure>
-            <a href="../assets/research/kfq_event_study_income.png" target="_blank" rel="noopener"><img loading="lazy" src="../assets/research/kfq_event_study_income.png" alt="Event study: dynamic effects of development zones on per capita disposable income" width="1038" height="606" /></a>
-            <figcaption data-i18n="p1_cap1">Dynamic effects of zone establishment: no pre-treatment advantage, then a negative effect that sets in the implication year and <strong>deepens over time</strong>.</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/research/kfq_mechanism_partial.png" target="_blank" rel="noopener"><img loading="lazy" src="../assets/research/kfq_mechanism_partial.png" alt="Partial correlation: firm output growth vs household income growth in treated counties" width="1011" height="606" /></a>
-            <figcaption data-i18n="p1_cap2">Mediation in action: within treated counties, faster firm output growth goes together with <strong>lower household income.</strong></figcaption>
-          </figure>
+      <div class="p-head">
+        <div class="p-head-main">
+          <span class="badge rr" data-i18n="b_jrs">Revised &amp; Submitting · JRS</span>
+          <div class="p-top"><span class="title" data-i18n="p1_t">Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China</span></div>
         </div>
-        <div class="flow" data-i18n="p1_flow"><div class="flow-box"><b>Zone establishment</b></div>
+        <div class="p-num">
+          <span class="v">−1.68<small>%***</small></span><span class="k">county per-capita disposable income, after zone establishment</span>
+        </div>
+      </div>
+      <div class="meta-strip" data-i18n="p1_meta"><div class="mi"><span class="lab">data</span>2000–2017 county panel · 2,598 provincial+ zones · 4,455 county-year observations</div><div class="mi"><span class="lab">design</span>Staggered DID → CSDID · PSM · event study · Oster δ</div></div>
+      <p class="question" data-i18n="p1_q">When local governments attract firms into development zones with tax preferences rather than genuine market agglomeration,
+          do <em>households</em> end up paying for the expansion of industry? This paper says yes.</p>
+      <div class="figs two">
+        <figure>
+          <a href="../assets/research/kfq_event_study_income.png" target="_blank" rel="noopener"><img loading="lazy" src="../assets/research/kfq_event_study_income.png" alt="Event study: dynamic effects of development zones on per capita disposable income" width="1038" height="606" /></a>
+          <figcaption data-i18n="p1_cap1">Dynamic effects of zone establishment: no pre-treatment advantage, then a negative effect that sets in the implication year and <strong>deepens over time</strong>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/research/kfq_mechanism_partial.png" target="_blank" rel="noopener"><img loading="lazy" src="../assets/research/kfq_mechanism_partial.png" alt="Partial correlation: firm output growth vs household income growth in treated counties" width="1011" height="606" /></a>
+          <figcaption data-i18n="p1_cap2">Mediation in action: within treated counties, faster firm output growth goes together with <strong>lower household income.</strong></figcaption>
+        </figure>
+      </div>
+      <div class="flow" data-i18n="p1_flow"><div class="flow-box"><b>Zone establishment</b></div>
           <div class="arrow">→</div>
           <div class="flow-box mid">Firm output growth ↑ <b>+7%***</b></div>
           <div class="arrow">→</div>
           <div class="flow-box bad"><b>Household income −1.68%***</b></div>
           <div class="flow-note"><b>Why firm output growth hurts household income:</b> because zone attraction runs through tax preferences rather than market agglomeration (see above), fiscal spending tilts toward firm-side incentives and compresses expenditures on livelihood services — so the faster output grows in treatment counties, the lower household income falls.</div></div>
-        <ul class="s-key" data-i18n="p1_key"><li><b>−1.68%***</b> decline in county per-capita disposable income after zone establishment; robust in CSDID (−1.96%) and PSM (−1.96%).</li><li><b>Mediator — firm output growth:</b> zones raise above-scale enterprise output growth by <b>+7%***</b>; because attraction is tax-preference-led, fiscal spending flows more toward tax incentives targeting firms, compressing livelihood expenditures that benefit residents — the faster firm output grows, the lower residents' disposable income actually becomes.</li><li><b>Heterogeneity:</b> fiscal pressure amplifies the loss (high-pressure −8.64%*** vs low-pressure −1.18%*, ≈7×; none in capital cities); the effect concentrates in 2004–06 cleanup cohorts and high-growth counties, and is not a migrant-composition artifact.</li></ul>
-      </div>
+      <ul class="s-key" data-i18n="p1_key"><li><b>−1.68%***</b> decline in county per-capita disposable income after zone establishment; robust in CSDID (−1.96%) and PSM (−1.96%).</li><li><b>Mediator — firm output growth:</b> zones raise above-scale enterprise output growth by <b>+7%***</b>; because attraction is tax-preference-led, fiscal spending flows more toward tax incentives targeting firms, compressing livelihood expenditures that benefit residents — the faster firm output grows, the lower residents' disposable income actually becomes.</li><li><b>Heterogeneity:</b> fiscal pressure amplifies the loss (high-pressure −8.64%*** vs low-pressure −1.18%*, ≈7×; none in capital cities); the effect concentrates in 2004–06 cleanup cohorts and high-growth counties, and is not a migrant-composition artifact.</li></ul>
     </article>
 
     <article class="paper" data-reveal>
-      <aside class="rail">
-        <span class="badge rr" data-i18n="b_hssc">R&amp;R · HSSC</span>
-        <div class="s-meta" data-i18n="p2_meta"><div><span class="lab">data</span>226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)</div><div><span class="lab">design</span>TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div></div>
-      </aside>
-      <div class="paper-main">
-        <div class="p-top"><a class="title link" href="https://www.researchsquare.com/article/rs-9354774/v1" target="_blank" rel="noopener" data-i18n="p2_t">Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities ↗</a></div>
-        <p class="question" data-i18n="p2_q">Population Agglomeration is a production engine but not automatically a consumption engine: cities have integrated migrants into <em>production</em>
+      <div class="p-head">
+        <div class="p-head-main">
+          <span class="badge rr" data-i18n="b_hssc">R&amp;R · HSSC</span>
+          <div class="p-top"><a class="title link" href="https://www.researchsquare.com/article/rs-9354774/v1" target="_blank" rel="noopener" data-i18n="p2_t">Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities ↗</a></div>
+        </div>
+        <div class="p-num">
+          <span class="v">−0.694<small>***</small></span><span class="k">density effect on consumption, IV estimate</span>
+        </div>
+      </div>
+      <div class="meta-strip" data-i18n="p2_meta"><div class="mi"><span class="lab">data</span>226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)</div><div class="mi"><span class="lab">design</span>TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div></div>
+      <p class="question" data-i18n="p2_q">Population Agglomeration is a production engine but not automatically a consumption engine: cities have integrated migrants into <em>production</em>
           while leaving them outside the arrangements that turn urban location into <em>consumption</em>.</p>
-        <div class="fig-bars" data-i18n="p2_bars"><p class="fig-title">Micro evidence (income · housing) and the outcome (non-housing consumption) — response to city tier, by hukou group</p>
+      <div class="fig-bars" data-i18n="p2_bars"><p class="fig-title">Micro evidence (income · housing) and the outcome (non-housing consumption) — response to city tier, by hukou group</p>
           <div class="bars"><div class="bars-label">Evidence ① Income</div>
             <div class="bar"><span style="width:91%">Local 0.073–0.080***</span></div>
             <div class="bar miss"><span style="width:44%">Non-local non-agric. 0.035 (n.s.)</span></div>
@@ -168,43 +175,53 @@
             <div class="bar"><span style="width:78%">Non-local non-agric. 0.058**</span></div>
             <div class="bar miss"><span style="width:34%">Non-local agric. 0.025 <small>(n.s.)</small></span></div>
           </div>
-          <p class="fig-title miss-note">Red = the missing dividend: income premiums accrue to local households only (p&lt;0.01) while housing costs rise for everyone — non-local agricultural households pay full price without the premium.</p>
+          <p class="fig-title miss-note">Amber = the missing dividend: income premiums accrue to local households only (p&lt;0.01) while housing costs rise for everyone — non-local agricultural households pay full price without the premium.</p>
         </div>
-        <ul class="s-key" data-i18n="p2_key"><li><b>Macro pattern:</b>&nbsp;population agglomeration–household consumption is an inverted U (turning point ≈ 256 people/km²; 74.2% of city-years on the downward segment); linear estimate −0.120%, amplified to <b>−0.694***</b> when density is instrumented by 1820 historical density.</li><li><b>City-level moderation:</b> the negative density effect strengthens where net in-migrant shares are higher (density × in-migrant share −0.075***) — the institutional imprint of exclusion.</li></ul>
-      </div>
+      <ul class="s-key" data-i18n="p2_key"><li><b>Macro pattern:</b>&nbsp;population agglomeration–household consumption is an inverted U (turning point ≈ 256 people/km²; 74.2% of city-years on the downward segment); linear estimate −0.120%, amplified to <b>−0.694***</b> when density is instrumented by 1820 historical density.</li><li><b>City-level moderation:</b> the negative density effect strengthens where net in-migrant shares are higher (density × in-migrant share −0.075***) — the institutional imprint of exclusion.</li></ul>
     </article>
 
     <article class="paper" data-reveal>
-      <aside class="rail">
-        <span class="badge wp" data-i18n="b_wp">Working Paper</span>
-        <div class="s-meta" data-i18n="p3_meta"><div><span class="lab">data</span>170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)</div><div><span class="lab">design</span>Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div></div>
-      </aside>
-      <div class="paper-main">
-        <div class="p-top"><span class="title" data-i18n="p3_t">The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market</span></div>
-        <p class="question" data-i18n="p3_q">Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:
+      <div class="p-head">
+        <div class="p-head-main">
+          <span class="badge wp" data-i18n="b_wp">Working Paper</span>
+          <div class="p-top"><span class="title" data-i18n="p3_t">The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market</span></div>
+        </div>
+        <div class="p-num">
+          <span class="v">−0.054<small>***</small></span><span class="k">within-occupation skill diversity, post ChatGPT</span>
+          <span class="v">+0.172<small>***</small></span><span class="k">between-occupation skill diversity</span>
+        </div>
+      </div>
+      <div class="meta-strip" data-i18n="p3_meta"><div class="mi"><span class="lab">data</span>170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)</div><div class="mi"><span class="lab">design</span>Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div></div>
+      <p class="question" data-i18n="p3_q">Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:
           <b>convergence within occupations, divergence between occupations, and selective equalization of wages</b>.</p>
-        <div class="flow" data-i18n="p3_flow"><div class="flow-box"><b>GenAI exposure ↑<br><small>(ChatGPT, 12/2022)</small></b></div>
+      <div class="flow2" data-i18n="p3_flow">
+        <div class="path"><span class="path-tag">path A</span>
+          <div class="flow-box"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>
           <div class="arrow">→</div>
           <div class="flow-box">General auxiliary skills displaced <small>α₂ −0.009***</small></div>
           <div class="arrow">→</div>
           <div class="flow-box bad"><b>Within-occupation diversity ↓ −0.054***</b></div>
-          <div class="arrow">∥</div>
+        </div>
+        <div class="path"><span class="path-tag">path B</span>
+          <div class="flow-box"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>
+          <div class="arrow">→</div>
           <div class="flow-box">Occupation-specific auxiliary skills reshaped</div>
           <div class="arrow">→</div>
           <div class="flow-box ok"><b>Between-occupation diversity ↑ +0.172***</b></div>
-          <div class="flow-note">"Convergence within, divergence between" plus selective equalization: the Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</div></div>
-        <ul class="s-key" data-i18n="p3_key"><li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li><li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li><li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li><li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li></ul>
+        </div>
+        <p class="flow-note">"Convergence within, divergence between" plus selective equalization: the wage Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</p>
       </div>
+      <ul class="s-key" data-i18n="p3_key"><li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li><li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li><li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li><li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li></ul>
     </article>
 
     <article class="paper compact" data-reveal>
-      <aside class="rail">
-        <span class="badge award" data-i18n="b_icm">ICM 2023 · Meritorious Winner (Top 13%)</span>
-      </aside>
-      <div class="paper-main">
-        <div class="p-top"><span class="title" data-i18n="icm_t">Regional Development: Both the Creator and Acceptor of Light Pollution</span></div>
-        <p class="desc" data-i18n="icm_desc">Modeling-competition paper on who creates and who absorbs light pollution in regional development; responsible for framework design, variable construction, and English writing (2011–2019 city panel).</p>
+      <div class="p-head">
+        <div class="p-head-main">
+          <span class="badge award" data-i18n="b_icm">ICM 2023 · Meritorious Winner (Top 13%)</span>
+          <div class="p-top"><span class="title" data-i18n="icm_t">Regional Development: Both the Creator and Acceptor of Light Pollution</span></div>
+        </div>
       </div>
+      <p class="desc" data-i18n="icm_desc">Modeling-competition paper on who creates and who absorbs light pollution in regional development; responsible for framework design, variable construction, and English writing (2011–2019 city panel).</p>
     </article>
 
     <div class="item card" data-reveal data-i18n="res_note"><p style="margin:0"><b>What research contributes to my industry work:</b> the discipline to build a usable dataset out of messy sources, the habit of checking whether a result survives a different identification strategy, and bilingual writing that ships to a deadline.</p></div>

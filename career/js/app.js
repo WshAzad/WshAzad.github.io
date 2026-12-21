@@ -44,8 +44,8 @@
     });
     document.title =
       l === "zh"
-        ? "Shuhan WANG｜求职主页 · 数据与行业研究"
-        : "Shuhan WANG | Data & Industry Research — Job Profile";
+        ? "Shuhan WANG｜研究主页"
+        : "Shuhan WANG | Generative AI & Hiring — Agglomeration, Place-Based Policy";
     if (langBtn) langBtn.textContent = l === "zh" ? "EN" : "中文";
     setYear();
     try {
@@ -56,14 +56,21 @@
   if (langBtn)
     on(langBtn, "click", () => applyLang(lang === "zh" ? "en" : "zh"));
 
-  /* ---------- 2. 进度条 + 导航高亮 ---------- */
+  /* ---------- 2. 进度条 + 导航变色 + 高亮 ---------- */
   const bar = $("#progressBar");
   const toTop = $("#toTop");
+  const nav = $("#nav");
+  const heroEl = document.querySelector(".hero");
+  const darkHero = heroEl && !heroEl.classList.contains("light");
   function onScroll() {
     const h = document.documentElement;
     const pct = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
     if (bar) bar.style.width = (pct * 100).toFixed(1) + "%";
     if (toTop) toTop.classList.toggle("show", h.scrollTop > 480);
+    if (nav && darkHero) {
+      const past = h.scrollTop > heroEl.offsetHeight - 72;
+      nav.classList.toggle("solid", past && h.scrollTop > 0);
+    }
   }
   on(window, "scroll", onScroll, { passive: true });
   onScroll();
