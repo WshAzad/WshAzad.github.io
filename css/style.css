@@ -102,6 +102,13 @@ img { max-width: 100%; }
   background: linear-gradient(90deg, rgba(10, 17, 32, .85) 0%, rgba(10, 17, 32, .35) 42%, rgba(10, 17, 32, 0) 62%);
 }
 .hero-inner { position: relative; z-index: 2; width: 100%; max-width: var(--wrap-max); margin: 0 auto; padding: 7rem 1.4rem 6rem; }
+.hero-id { display: flex; gap: 1.6rem; align-items: flex-start; }
+.hero-photo { flex: 0 0 auto; }
+.hero-photo .photo {
+  width: 132px; height: 174px; object-fit: cover; object-position: top;
+  display: block; padding: 6px;
+  border: 1px solid rgba(239, 228, 204, .4); background: rgba(239, 228, 204, .05);
+}
 .hero-name h1 {
   font-family: var(--font-display); font-weight: 700; color: var(--warm);
   font-size: calc(clamp(2.6rem, 5vw, 3.7rem) * var(--scale-h1));
@@ -324,6 +331,8 @@ footer a { color: var(--ink-2); }
 }
 @media (max-width: 760px) {
   .hero { min-height: 0; }
+  .hero-id { gap: 1.1rem; }
+  .hero-photo .photo { width: 104px; height: 138px; padding: 4px; }
   .hero::after {
     content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 58%; z-index: 1; pointer-events: none;
     background: linear-gradient(180deg, rgba(10, 17, 32, 0) 0%, rgba(10, 17, 32, .9) 78%);
