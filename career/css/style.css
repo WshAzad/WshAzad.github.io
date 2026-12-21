@@ -59,21 +59,21 @@ img { max-width: 100%; }
 .brand { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; letter-spacing: .01em; color: var(--warm); text-decoration: none; }
 .nav-links { display: flex; gap: .1rem; margin-left: auto; }
 .nav-links a {
-  color: rgba(239, 228, 204, .78); padding: .25rem .6rem .2rem; font-size: .92rem;
+  color: rgba(239, 228, 204, .95); padding: .25rem .6rem .2rem; font-size: .92rem;
   text-decoration: none; border-bottom: 2px solid transparent;
   transition: color .15s ease, border-color .15s ease;
 }
-.nav-links a:hover { color: var(--warm); }
-.nav-links a.active { color: var(--warm); border-bottom-color: var(--amber-bright); }
+.nav-links a:hover { color: #fff; }
+.nav-links a.active { color: #fff; border-bottom-color: var(--amber-bright); }
 .nav-actions { display: flex; gap: .4rem; align-items: center; }
 .icon-btn {
-  background: transparent; color: rgba(239, 228, 204, .85); border: 1px solid rgba(239, 228, 204, .32);
+  background: transparent; color: var(--warm); border: 1px solid rgba(239, 228, 204, .5);
   cursor: pointer; height: 32px; border-radius: var(--radius);
   font-family: var(--font-mono); font-size: .78rem; padding: 0 .6rem; line-height: 1;
   display: inline-flex; align-items: center; justify-content: center;
   transition: color .15s ease, border-color .15s ease;
 }
-.icon-btn:hover { color: var(--warm); border-color: var(--amber-bright); }
+.icon-btn:hover { color: #fff; border-color: var(--amber-bright); }
 .icon-btn:active { transform: translateY(1px); }
 .menu-btn { display: none; }
 .progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0%; background: var(--amber-bright); transition: width .08s linear; }
@@ -81,10 +81,10 @@ img { max-width: 100%; }
 /* 滚过首屏后：白底黑字 */
 .nav.solid { background: color-mix(in srgb, var(--paper) 92%, transparent); border-bottom-color: var(--rule); }
 .nav.solid .brand, .nav.solid .nav-links a.active { color: var(--ink); }
-.nav.solid .nav-links a { color: var(--ink-2); }
+.nav.solid .nav-links a { color: #33383e; }
 .nav.solid .nav-links a:hover { color: var(--ink); }
 .nav.solid .nav-links a.active { border-bottom-color: var(--amber); }
-.nav.solid .icon-btn { color: var(--ink-2); border-color: var(--rule-strong); }
+.nav.solid .icon-btn { color: #33383e; border-color: #9a9992; }
 .nav.solid .icon-btn:hover { color: var(--amber-deep); border-color: var(--amber); }
 .nav.solid .progress { background: var(--amber); }
 .nav.solid .nav-links { background: transparent; }
