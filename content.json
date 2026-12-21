@@ -24,12 +24,12 @@
   "zh": "应用经济学 硕士在读（2027年 3月 毕业）<br>华东理工大学 · 上海"
  },
  "hero_dir": {
-  "en": "For my doctorate I study how generative AI is rewriting hiring — the experience thresholds, skills and wages employers ask for — measured across China's urban labour market.",
-  "zh": "博士阶段，我研究生成式 AI 如何改写招聘——雇主要求的经验门槛、技能与工资，如何在中国城市劳动力市场被重新定价。"
+  "en": "For my doctorate I study whether generative AI widens or narrows entry into skilled work — measuring the knowledge, skills and experience thresholds employers advertise, and pairing posting data with fieldwork inside firms.",
+  "zh": "我的博士研究问：生成式 AI 会放宽还是收紧技术工作的入场门槛——测量雇主张榜要求的知识、技能与经验门槛，并把招聘面板数据与企业内部田野结合。"
  },
  "hero_int": {
-  "en": "generative AI &amp; labour markets · technological change and skill demand · urban agglomeration &amp; household welfare · hukou segmentation · place-based industrial policy · quasi-experimental methods",
-  "zh": "生成式 AI 与劳动力市场 · 技术变革与技能需求 · 城市集聚与家庭福利 · 户籍分割 · 地方产业政策 · 准实验方法"
+  "en": "generative AI &amp; labour markets · hiring requirements &amp; experience thresholds · task allocation &amp; verification · skill formation · computational social science · mixed methods",
+  "zh": "生成式 AI 与劳动力市场 · 招聘要求与经验门槛 · 任务配置与验证 · 技能形成 · 计算社会科学 · 混合方法"
  },
  "cv_chip": {
   "en": "⬇ CV (PDF)",
@@ -47,37 +47,41 @@
   "en": "Proposed Doctoral Research",
   "zh": "博士研究计划"
  },
+ "prog_sub": {
+  "en": "Working title — Generative AI and Hiring Requirements: Task Allocation, Verification and Entry",
+  "zh": "拟题——生成式 AI 与招聘要求：任务配置、验证与入场"
+ },
  "prog_t": {
-  "en": "Generative AI does not just answer questions; it changes what employers ask of people. My doctoral research measures that shift: what happens to hiring requirements — experience thresholds, skill demands and the wages attached to them — across Chinese cities after ChatGPT turned generative AI into a general-purpose workplace tool.",
-  "zh": "生成式 AI 不只是回答问题，它在改变雇主要求于人什么。我的博士研究要测量这一转变：ChatGPT 让生成式 AI 成为通用工作工具之后，中国各城市的招聘要求——经验门槛、技能需求以及与之挂钩的工资——发生了什么。"
+  "en": "Generative AI now performs cognitive tasks that job postings long assumed applicants bring with them. Does handing those tasks to machines widen entry for less experienced workers — or raise the expertise demanded of those who remain? My doctoral research follows advertised knowledge, skill and experience requirements across occupations before and after generative AI's arrival — and pairs the posting panel with fieldwork inside firms, because what is advertised and what is practised are two different things.",
+  "zh": "生成式 AI 已经接手了招聘启事默认求职者自带的认知任务。把这些任务交给机器，会为经验较浅的求职者放宽入场，还是抬高对留下的人的要求？我的博士研究追踪生成式 AI 到来前后、不同事前任务暴露度职业间，雇主张榜要求的知识、技能与经验如何变化——并把招聘面板与企业内部田野配对：因为启事上写的，与实际在做的，是两回事。"
  },
  "prog_m1t": {
-  "en": "Measure",
-  "zh": "测量"
+  "en": "Requirements",
+  "zh": "要求内容"
  },
  "prog_m1": {
-  "en": "Turn a decade of online job postings (2014–2026, ≈9 million ads) into comparable indicators — occupation maps, experience requirements, skill inventories — through an auditable, reproducible pipeline.",
-  "zh": "把十年在线招聘广告（2014–2026，约 900 万条）变成可比指标——职业映射、经验要求、技能清单——整条流水线可审计、可复现。"
+  "en": "Measure advertised knowledge, skill and task content across occupations with different pre-event exposure — dictionaries, supervised classifiers and language-model coding, validated against human-coded test sets on a rebuilt 2014–2026 postings panel (≈9 million ads).",
+  "zh": "在不同事前任务暴露度的职业间，测量启事所载的知识、技能与任务内容——词典、监督分类器与大模型编码并行，以人工编码测试集校验；数据为重建的 2014–2026 招聘面板（约 900 万条）。"
  },
  "prog_m2t": {
-  "en": "Identify",
-  "zh": "识别"
+  "en": "Thresholds",
+  "zh": "经验门槛"
  },
  "prog_m2": {
-  "en": "Treat the December 2022 release of ChatGPT as a quasi-natural experiment on a city × occupation × month panel: continuous-treatment DID, composition checks, event-study honesty.",
-  "zh": "把 2022 年 12 月 ChatGPT 的发布当作准自然实验，在城市 × 职业 × 月份面板上用连续处理 DID、构成检验与事件研究诚实性来识别因果。"
+  "en": "Track experience minima and entry conditions: whether postings still open the door to applicants with at most one year of experience, and how thresholds pair with the requirement bundles that surround them.",
+  "zh": "追踪经验下限与入场条件：启事是否仍向经验不超过一年的求职者敞开，门槛又如何与其余要求组合配对出现。"
  },
  "prog_m3t": {
-  "en": "Explain",
-  "zh": "解释"
+  "en": "Organisations",
+  "zh": "组织机制"
  },
  "prog_m3": {
-  "en": "Trace who is re-priced: which occupations tighten or loosen their requirements, and what the shift does to skill diversity and wage inequality.",
-  "zh": "追踪谁被重新定价：哪些职业收紧或放松了要求，这一转变又如何作用于技能多样性与工资不平等。"
+  "en": "Embedded firm timelines reconstruct the dated decisions behind posting revisions — deployment configuration, verification authority, novice training and screening rules — to tell changed work from changed screening.",
+  "zh": "嵌入企业的时间线重建启事修订背后的带日期决策——部署配置、验证权限、新人培养与筛选规则——以区分「工作真的变了」与「筛选变了」。"
  },
  "prog_note": {
-  "en": "Proposed doctoral direction — empirical work under way on a rebuilt 2014–2026 job-postings panel.",
-  "zh": "拟议博士方向——实证工作正在进行：重建 2014–2026 招聘广告面板。"
+  "en": "Proposed doctoral direction — a three-study design; the postings panel is being rebuilt on 2014–2026 data. Full proposal available on request.",
+  "zh": "拟议博士方向——三研究设计；招聘面板正基于 2014–2026 数据重建。完整研究计划可索取。"
  },
  "sec_research": {
   "en": "Research",

@@ -97,8 +97,8 @@
 
   function labels() {
     return document.documentElement.lang === "zh"
-      ? { cap: "技能共现空间 —— 职业内收敛 · 职业间分化", ev: "2022.12" }
-      : { cap: "skill co-occurrence space — convergence within, divergence between", ev: "Dec 2022" };
+      ? { cap: "任务空间里的招聘要求 —— 生成式 AI 会放宽还是收紧入场？", ev: "2022.12" }
+      : { cap: "hiring requirements in task space — does generative AI widen or narrow entry?", ev: "Dec 2022" };
   }
 
   function draw(t) {
