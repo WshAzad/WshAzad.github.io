@@ -45,6 +45,7 @@ a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--
 a:hover { color: var(--amber-deep); text-decoration-color: var(--amber); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: var(--radius); }
 img { max-width: 100%; }
+.figs img { width: 100%; height: auto; display: block; }
 .wrap { max-width: var(--wrap-max); margin: 0 auto; padding: 0 1.4rem 3rem; }
 
 /* ============ 顶部导航（首屏上透明深色，滚过后转白） ============ */
