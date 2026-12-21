@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shuhan WANG | Generative AI &amp; Hiring — Skill Demand, Requirements &amp; Wages</title>
-<meta name="description" content="Shuhan Wang — M.A. candidate in Applied Economics at ECUST. Proposed doctoral research: how generative AI reshapes hiring requirements, skill demand and wages across China's urban labour market. Papers on skill diversity, wage inequality, place-based policy and household income.">
+<meta name="description" content="Shuhan Wang — M.A. candidate in Applied Economics at ECUST. Proposed doctoral research: how generative AI reshapes hiring requirements, skill demand and wages across China's urban labour market. Papers on place-based policy, household income, agglomeration and hukou segmentation.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1526'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23d9a05b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/theme.css">
@@ -49,7 +49,6 @@
     </div>
     <div class="factline" data-reveal>
       <div class="stat"><span class="num">2</span><span class="lbl" data-i18n="st_rr">R&amp;R Papers</span></div>
-      <div class="stat"><span class="num">1</span><span class="lbl" data-i18n="st_wp">Working Paper</span></div>
       <div class="stat"><span class="num">3.91</span><span class="lbl" data-i18n="st_gpa">M.A. GPA</span></div>
     </div>
   </div>
@@ -66,7 +65,7 @@
       <div class="move"><b data-i18n="prog_m2t">Identify</b><p data-i18n="prog_m2">Treat the December 2022 release of ChatGPT as a quasi-natural experiment on a city × occupation × month panel: continuous-treatment DID, composition checks, event-study honesty.</p></div>
       <div class="move"><b data-i18n="prog_m3t">Explain</b><p data-i18n="prog_m3">Trace who is re-priced: which occupations tighten or loosen their requirements, and what the shift does to skill diversity and wage inequality.</p></div>
     </div>
-    <p class="prog-note" data-i18n="prog_note">Proposed doctoral direction — the working paper below is its empirical foundation.</p>
+    <p class="prog-note" data-i18n="prog_note">Proposed doctoral direction — empirical work under way on a rebuilt 2014–2026 job-postings panel.</p>
   </section>
 
   <!-- ============ 研究 ============ -->
@@ -76,48 +75,8 @@
     <div class="filters" data-reveal>
       <button class="chip filter active" data-filter="all" data-i18n="f_all">All</button>
       <button class="chip filter" data-filter="rr" data-i18n="f_rr">Peer Revision</button>
-      <button class="chip filter" data-filter="wp" data-i18n="f_wp">Working Paper</button>
       <button class="chip filter" data-filter="award" data-i18n="f_award">Competition</button>
     </div>
-
-    <!-- ===== 论文一（旗舰）：生成式 AI 与技能多样性与工资不平等 ===== -->
-    <article class="paper" data-tags="wp" data-reveal>
-      <div class="p-head">
-        <div class="p-head-main">
-          <span class="badge wp" data-i18n="b_wp">Working Paper</span>
-          <div class="p-top"><span class="title" data-i18n="p3_t">The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market</span></div>
-        </div>
-        <div class="p-num">
-          <span class="v">−0.054<small>***</small></span><span class="k">within-occupation skill diversity, post ChatGPT</span>
-          <span class="v">+0.172<small>***</small></span><span class="k">between-occupation skill diversity</span>
-        </div>
-      </div>
-      <div class="meta-strip" data-i18n="p3_meta"><div class="mi"><span class="lab">data</span>170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)</div><div class="mi"><span class="lab">design</span>Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div><div class="mi"><span class="lab">exposure</span>GPT-4 occupation-level AI exposure index (PKU × Zhaopin)</div></div>
-      <p class="question" data-i18n="p3_q">Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:
-          <b>convergence within occupations, divergence between occupations, and selective equalization of wages</b>.</p>
-      <p class="abstract" data-i18n="p3_abs"><strong>Abstract —</strong> The public release of ChatGPT in December 2022 marked the transition of generative AI from a niche technology to a widely deployable general-purpose tool. Exploiting this quasi-natural experiment, we construct a city × occupation × month panel from January 2021 to December 2024 using job postings from China's major online recruitment platforms, and employ a continuous-treatment difference-in-differences framework to identify the causal effects of generative AI exposure on skill diversity and wage inequality. We find: (1) AI exposure significantly reduces within-occupation skill diversity (β₂ = −0.054, p &lt; 0.001) but increases between-occupation skill diversity (β₂ = 0.172, p &lt; 0.001) after ChatGPT's release, revealing a "convergence-within, divergence-between" dual pattern; (2) the wage Gini coefficient declines with AI exposure (β₂ = −0.041, p = 0.017), but quantile regression reveals this equalizing effect concentrates at lower quantiles while vanishing at higher quantiles, confirming a "selective equalization" hypothesis; (3) mediation analysis shows that general auxiliary skill displacement mediates within-occupation diversity decline, while occupation-specific auxiliary skill expansion mediates between-occupation diversity divergence; (4) spatial heterogeneity indicates effects are most pronounced in high-GDP cities and medium-exposure industries.</p>
-      <div class="flow2" data-i18n="p3_flow">
-        <div class="path"><span class="path-tag">path A</span>
-          <div class="flow-box"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>
-          <div class="arrow">→</div>
-          <div class="flow-box">General auxiliary skills displaced <small>α₂ −0.009***</small></div>
-          <div class="arrow">→</div>
-          <div class="flow-box bad"><b>Within-occupation diversity ↓ −0.054***</b></div>
-        </div>
-        <div class="path"><span class="path-tag">path B</span>
-          <div class="flow-box"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>
-          <div class="arrow">→</div>
-          <div class="flow-box">Occupation-specific auxiliary skills reshaped</div>
-          <div class="arrow">→</div>
-          <div class="flow-box ok"><b>Between-occupation diversity ↑ +0.172***</b></div>
-        </div>
-        <p class="flow-note">"Convergence within, divergence between" plus selective equalization: the wage Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</p>
-      </div>
-      <ul class="s-key" data-i18n="p3_key"><li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li>
-          <li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li>
-          <li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li>
-          <li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li></ul>
-    </article>
 
     <!-- ===== 论文二：开发区与家庭收入 ===== -->
     <article class="paper" data-tags="rr" data-reveal>

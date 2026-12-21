@@ -132,8 +132,8 @@
   "zh": "研究"
  },
  "res_intro": {
-  "en": "<p style=\"margin:0\">Under the guidance of my supervisor, I completed the research process from data collection and model construction to thesis writing, producing two academic papers, which are now in the revision and resubmission stage; and I independently conducted a working paper about Gen AI now.</p>",
-  "zh": "<p style=\"margin-top:0\">在导师的指导下，个人完成了从数据搜集，模型构建到论文撰写的研究过程，并产出两篇学术论文，目前已进入修改再审阶段；独立开展了一篇工作论文。</p>"
+  "en": "<p style=\"margin:0\">Under the guidance of my supervisor, I completed the research process from data collection and model construction to thesis writing, producing two academic papers, which are now in the revision and resubmission stage.</p>",
+  "zh": "在导师指导下，我完成了从数据收集、模型构建到论文写作的完整研究流程，产出两篇学术论文，目前均处于修改再投稿阶段。"
  },
  "b_jrs": {
   "en": "Revised &amp; Submitting · JRS",
@@ -190,30 +190,6 @@
  "p2_key": {
   "en": "<li><b>Macro pattern:</b>&nbsp;population agglomeration–household consumption is an inverted U (turning point ≈ 256 people/km²; 74.2% of city-years on the downward segment); linear estimate −0.120%, amplified to <b>−0.694***</b> when density is instrumented by 1820 historical density.</li><li><b>City-level moderation:</b> the negative density effect strengthens where net in-migrant shares are higher (density × in-migrant share −0.075***) — the institutional imprint of exclusion.</li>",
   "zh": "<li><b>宏观规律：</b>密度–消费呈倒 U（拐点 ≈256 人/km²；74.2% 城市-年在下行段）；线性估计 −0.120%，以 1820 年历史密度为工具变量后放大至 <b>−0.694***</b>。</li><li><b>城市层调节：</b>净流入人口占比越高，密度的负效应越强（密度×移民占比 −0.075***）——排斥在城市层面的制度印记。</li>"
- },
- "b_wp": {
-  "en": "Working Paper",
-  "zh": "工作论文"
- },
- "p3_t": {
-  "en": "The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market",
-  "zh": "生成式AI暴露对技能多样性与工资不平等的影响：来自中国城市—职业劳动力市场的证据"
- },
- "p3_meta": {
-  "en": "<div class=\"mi\"><span class=\"lab\">data</span>170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)</div><div class=\"mi\"><span class=\"lab\">design</span>Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div>",
-  "zh": "<div><span class=\"lab\">数据</span>170 城 × 99 职业 × 月度，2021.01–2024.12（约 12 万观测，在线招聘平台）</div><div><span class=\"lab\">设计</span>连续处理 DID（ChatGPT，2022.12）· 中介分析 · 分位数回归</div>"
- },
- "p3_q": {
-  "en": "Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:\n          <b>convergence within occupations, divergence between occupations, and selective equalization of wages</b>.",
-  "zh": "生成式AI是拉平者，还是新的不平等制造者？从技能多样性的视角看，两者皆是：<b>职业内收敛、职业间分化、工资“选择性均等化”</b>。"
- },
- "p3_flow": {
-  "en": "<div class=\"path\"><span class=\"path-tag\">path A</span>\n          <div class=\"flow-box\"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box\">General auxiliary skills displaced <small>α₂ −0.009***</small></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box bad\"><b>Within-occupation diversity ↓ −0.054***</b></div>\n        </div>\n        <div class=\"path\"><span class=\"path-tag\">path B</span>\n          <div class=\"flow-box\"><b>GenAI exposure ↑</b><small>ChatGPT, 12/2022</small></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box\">Occupation-specific auxiliary skills reshaped</div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box ok\"><b>Between-occupation diversity ↑ +0.172***</b></div>\n        </div>\n        <p class=\"flow-note\">\"Convergence within, divergence between\" plus selective equalization: the wage Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</p>",
-  "zh": "<div class=\"path\"><span class=\"path-tag\">通路 A</span><div class=\"flow-box\"><b>生成式 AI 暴露度 ↑</b><small>ChatGPT，2022.12</small></div><div class=\"arrow\">→</div><div class=\"flow-box\">通用辅助技能被替代 <small>α₂ −0.009***</small></div><div class=\"arrow\">→</div><div class=\"flow-box bad\"><b>职业内技能多样性 ↓ −0.054***</b></div></div><div class=\"path\"><span class=\"path-tag\">通路 B</span><div class=\"flow-box\"><b>生成式 AI 暴露度 ↑</b><small>ChatGPT，2022.12</small></div><div class=\"arrow\">→</div><div class=\"flow-box\">职业专属辅助技能被重塑</div><div class=\"arrow\">→</div><div class=\"flow-box ok\"><b>职业间技能多样性 ↑ +0.172***</b></div></div><p class=\"flow-note\">「职业内收敛、职业间分化」叠加选择性平等化：工资基尼下降 −0.041**，压缩由低端工资上涨驱动（p90–p10 差距 −0.800**）。</p>"
- },
- "p3_key": {
-  "en": "<li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li><li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li><li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li><li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li>",
-  "zh": "<li><b>收敛-分化双模式：</b>ChatGPT 发布后，职业内技能多样性 ↓ −0.054***，职业间多样性 ↑ +0.172***。</li><li><b>选择性均等化：</b>工资基尼 ↓ −0.041**；分位数上 +0.116***（p10）→ +0.055***（p50）→ −0.040*（p90）。</li><li><b>机制：</b>通用辅助技能被替代中介职业内收敛；职业专属辅助技能扩张中介职业间分化（bootstrap 置信区间不含 0）。</li><li><b>异质性：</b>高 GDP 城市职业间分化最强（Q4：0.337***）；工资均等在中等 GDP 城市最明显。</li>"
  },
  "b_icm": {
   "en": "ICM 2023 · Meritorious Winner (Top 13%)",
