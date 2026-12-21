@@ -40,6 +40,11 @@ export const FONT_PRESETS = {
     stack:
       '"Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, "SimSun", serif',
   },
+  charter: {
+    label: "Charter/Cambria 衬线（制图期刊风，当前）",
+    stack:
+      'Charter, "Bitstream Charter", Cambria, Georgia, "Songti SC", "STSong", "SimSun", serif',
+  },
   ui: {
     label: "UI 无衬线（SF / Roboto / 思源黑）",
     stack:

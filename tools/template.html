@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shuhan WANG | Research — Agglomeration, Place-Based Policy &amp; Generative AI</title>
-<meta name="description" content="Shuhan Wang — M.A. candidate in Applied Economics at ECUST. Research on agglomeration, hukou segmentation and consumption; place-based industrial policy and household income; generative AI, skill diversity and wage inequality.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='600' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<title>Shuhan WANG | Generative AI &amp; Hiring — Agglomeration, Place-Based Policy</title>
+<meta name="description" content="Shuhan Wang — M.A. candidate in Applied Economics at ECUST. Proposed doctoral research: how generative AI reshapes hiring requirements, skill demand and wages across China's urban labour market. Papers on agglomeration, hukou segmentation, place-based policy and household income.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b23b2c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='600' fill='%23f6f6f2' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
-<!-- ============ Top navigation ============ -->
+<!-- ============ 顶部导航 ============ -->
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a href="#top" class="brand">Shuhan&nbsp;WANG</a>
     <nav class="nav-links" id="navLinks">
+      <a href="#program" data-nav="program" data-i18n="nav_program"><!--__I18N_nav_program__--></a>
       <a href="#research" data-nav="research" data-i18n="nav_research"><!--__I18N_nav_research__--></a>
       <a href="#education" data-nav="education" data-i18n="nav_education"><!--__I18N_nav_education__--></a>
       <a href="#experience" data-nav="experience" data-i18n="nav_experience"><!--__I18N_nav_experience__--></a>
@@ -23,7 +24,6 @@
     </nav>
     <div class="nav-actions">
       <button id="langToggle" class="icon-btn lang-btn" title="Switch language" aria-label="Language">中文</button>
-      <button id="themeToggle" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">🌙</button>
       <button id="menuToggle" class="icon-btn menu-btn" title="Menu" aria-label="Menu">☰</button>
     </div>
   </div>
@@ -32,28 +32,49 @@
 
 <main class="wrap" id="top">
 
-  <!-- ============ Hero ============ -->
+  <!-- ============ 首屏 ============ -->
   <section class="hero">
-    <div class="hero-photo" data-reveal>
-      <img src="assets/photo.png" alt="Photo of Shuhan Wang" class="photo">
-    </div>
-    <div class="hero-main">
-      <h1 data-reveal>Shuhan WANG <span class="cn">王姝涵</span></h1>
-      <p class="role" data-reveal data-i18n="hero_role"><!--__I18N_hero_role__--></p>
-      <p class="interests" data-reveal data-i18n="hero_int"><!--__I18N_hero_int__--></p>
-      <div class="contact" data-reveal>
+    <div class="hero-left" data-reveal>
+      <div class="hero-id">
+        <div class="hero-photo"><img src="assets/photo.png" alt="Photo of Shuhan Wang" class="photo"></div>
+        <div class="hero-name">
+          <h1>Shuhan WANG <span class="cn">王姝涵</span></h1>
+          <p class="role" data-i18n="hero_role"><!--__I18N_hero_role__--></p>
+        </div>
+      </div>
+      <p class="hero-dir" data-i18n="hero_dir"><!--__I18N_hero_dir__--></p>
+      <p class="interests" data-i18n="hero_int"><!--__I18N_hero_int__--></p>
+      <div class="contact">
         <a class="chip" id="emailChip" href="mailto:20003003@mail.ecust.edu.cn">✉ 20003003@mail.ecust.edu.cn</a>
         <a class="chip" href="assets/CV_Wang_Shuhan.pdf?v=7b2bbe88" download data-i18n="cv_chip"><!--__I18N_cv_chip__--></a>
       </div>
-      <div class="stats" data-reveal>
-        <div class="stat"><span class="num" data-count="2" data-decimals="0">0</span><span class="lbl" data-i18n="st_rr"><!--__I18N_st_rr__--></span></div>
-        <div class="stat"><span class="num" data-count="1">0</span><span class="lbl" data-i18n="st_wp"><!--__I18N_st_wp__--></span></div>
-        <div class="stat"><span class="num" data-count="3.91" data-decimals="2">0</span><span class="lbl" data-i18n="st_gpa"><!--__I18N_st_gpa__--></span></div>
+      <div class="factline">
+        <div class="stat"><span class="num">2</span><span class="lbl" data-i18n="st_rr"><!--__I18N_st_rr__--></span></div>
+        <div class="stat"><span class="num">1</span><span class="lbl" data-i18n="st_wp"><!--__I18N_st_wp__--></span></div>
+        <div class="stat"><span class="num">3.91</span><span class="lbl" data-i18n="st_gpa"><!--__I18N_st_gpa__--></span></div>
       </div>
+    </div>
+    <div class="map-panel" data-reveal>
+      <div class="canvas-frame">
+        <canvas id="citymap" width="640" height="470" role="img" aria-label="Stylised map of mainland Chinese prefecture cities with the Hu Line and the December 2022 ChatGPT moment"></canvas>
+      </div>
+      <p class="map-cap" data-i18n="map_cap"><!--__I18N_map_cap__--></p>
     </div>
   </section>
 
-  <!-- ============ Research (three papers, visualized) ============ -->
+  <!-- ============ 博士研究计划 ============ -->
+  <section id="program">
+    <h2 class="sec-title" data-reveal data-i18n="sec_program"><!--__I18N_sec_program__--></h2>
+    <p class="prog-statement" data-reveal data-i18n="prog_t"><!--__I18N_prog_t__--></p>
+    <div class="prog-moves" data-reveal>
+      <div class="move"><b data-i18n="prog_m1t"><!--__I18N_prog_m1t__--></b><p data-i18n="prog_m1"><!--__I18N_prog_m1__--></p></div>
+      <div class="move"><b data-i18n="prog_m2t"><!--__I18N_prog_m2t__--></b><p data-i18n="prog_m2"><!--__I18N_prog_m2__--></p></div>
+      <div class="move"><b data-i18n="prog_m3t"><!--__I18N_prog_m3t__--></b><p data-i18n="prog_m3"><!--__I18N_prog_m3__--></p></div>
+    </div>
+    <p class="prog-note" data-i18n="prog_note"><!--__I18N_prog_note__--></p>
+  </section>
+
+  <!-- ============ 研究 ============ -->
   <section id="research">
     <h2 class="sec-title" data-reveal data-i18n="sec_research"><!--__I18N_sec_research__--></h2>
 
@@ -64,168 +85,138 @@
       <button class="chip filter" data-filter="award" data-i18n="f_award"><!--__I18N_f_award__--></button>
     </div>
 
-    <!-- ===== Paper 1: Development zones ===== -->
-    <article class="paper card study" data-tags="rr" data-reveal>
-      <div class="p-top">
-        <span class="title" data-expand data-i18n="p1_t"><!--__I18N_p1_t__--></span>
-        <span class="badge rr" data-i18n="b_jrs"><!--__I18N_b_jrs__--></span>
+    <!-- ===== 论文一（旗舰）：生成式 AI ===== -->
+    <article class="paper" data-tags="wp" data-reveal>
+      <aside class="rail">
+        <span class="badge wp" data-i18n="b_wp"><!--__I18N_b_wp__--></span>
+        <div class="s-meta" data-i18n="p3_meta"><!--__I18N_p3_meta__--></div>
+      </aside>
+      <div class="paper-main">
+        <div class="p-top"><span class="title" data-i18n="p3_t"><!--__I18N_p3_t__--></span></div>
+        <p class="question" data-i18n="p3_q"><!--__I18N_p3_q__--></p>
+        <p class="abstract" data-i18n="p3_abs"><!--__I18N_p3_abs__--></p>
+        <div class="flow" data-i18n="p3_flow"><!--__I18N_p3_flow__--></div>
+        <ul class="s-key" data-i18n="p3_key"><!--__I18N_p3_key__--></ul>
       </div>
+    </article>
 
-      <div class="study-body">
-        <p class="question" data-i18n="p1_q"><!--__I18N_p1_q__--></p>
-
+    <!-- ===== 论文二：开发区与家庭收入 ===== -->
+    <article class="paper" data-tags="rr" data-reveal>
+      <aside class="rail">
+        <span class="badge rr" data-i18n="b_jrs"><!--__I18N_b_jrs__--></span>
         <div class="s-meta" data-i18n="p1_meta"><!--__I18N_p1_meta__--></div>
-
-        
-
+      </aside>
+      <div class="paper-main">
+        <div class="p-top"><span class="title" data-i18n="p1_t"><!--__I18N_p1_t__--></span></div>
+        <p class="question" data-i18n="p1_q"><!--__I18N_p1_q__--></p>
         <p class="abstract" data-i18n="p1_abs"><!--__I18N_p1_abs__--></p>
-
-<div class="figs two">
+        <div class="figs two">
           <figure>
-            <a href="assets/research/kfq_event_study_income.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/kfq_event_study_income.png" alt="Event study: dynamic effects of development zones on per capita disposable income"></a>
+            <a href="assets/research/kfq_event_study_income.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/kfq_event_study_income.png" alt="Event study: dynamic effects of development zones on per capita disposable income" width="1038" height="606"></a>
             <figcaption data-i18n="p1_cap1"><!--__I18N_p1_cap1__--></figcaption>
           </figure>
           <figure>
-            <a href="assets/research/kfq_mechanism_partial.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/kfq_mechanism_partial.png" alt="Partial correlation: firm output growth vs household income growth in treated counties"></a>
+            <a href="assets/research/kfq_mechanism_partial.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/kfq_mechanism_partial.png" alt="Partial correlation: firm output growth vs household income growth in treated counties" width="1011" height="606"></a>
             <figcaption data-i18n="p1_cap2"><!--__I18N_p1_cap2__--></figcaption>
           </figure>
         </div>
-
         <div class="chan">
           <div class="chan-title" data-i18n="p1_chant"><!--__I18N_p1_chant__--></div>
           <div class="chan-box ok" data-i18n="p1_chanok"><!--__I18N_p1_chanok__--></div>
           <div class="chan-vs" data-i18n="p1_chanvs"><!--__I18N_p1_chanvs__--></div>
           <div class="chan-box dim" data-i18n="p1_chandim"><!--__I18N_p1_chandim__--></div>
         </div>
-
         <div class="flow" data-i18n="p1_flow"><!--__I18N_p1_flow__--></div>
-
         <ul class="s-key" data-i18n="p1_key"><!--__I18N_p1_key__--></ul>
-
-        
       </div>
     </article>
 
-    <!-- ===== Paper 2: Agglomeration & hukou ===== -->
-    <article class="paper card study" data-tags="rr" data-reveal>
-      <div class="p-top">
-        <a class="title link" data-expand href="https://www.researchsquare.com/article/rs-9354774/v1" target="_blank" rel="noopener" data-i18n="p2_t"><!--__I18N_p2_t__--></a>
+    <!-- ===== 论文三：集聚与户籍 ===== -->
+    <article class="paper" data-tags="rr" data-reveal>
+      <aside class="rail">
         <span class="badge rr" data-i18n="b_hssc"><!--__I18N_b_hssc__--></span>
-      </div>
-
-      <div class="study-body">
-        <p class="question" data-i18n="p2_q"><!--__I18N_p2_q__--></p>
-
         <div class="s-meta" data-i18n="p2_meta"><!--__I18N_p2_meta__--></div>
-
-        
-
+      </aside>
+      <div class="paper-main">
+        <div class="p-top"><a class="title link" href="https://www.researchsquare.com/article/rs-9354774/v1" target="_blank" rel="noopener" data-i18n="p2_t"><!--__I18N_p2_t__--></a></div>
+        <p class="question" data-i18n="p2_q"><!--__I18N_p2_q__--></p>
         <p class="abstract" data-i18n="p2_abs"><!--__I18N_p2_abs__--></p>
-
-<div class="figs two">
+        <div class="figs two">
           <figure>
-            <a href="assets/research/hssc_fig1_tradeoff.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/hssc_fig1_tradeoff.png" alt="Trade-off between agglomeration benefits and costs (conceptual)"></a>
+            <a href="assets/research/hssc_fig1_tradeoff.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/hssc_fig1_tradeoff.png" alt="Trade-off between agglomeration benefits and costs (conceptual)" width="6189" height="4097"></a>
             <figcaption data-i18n="p2_cap1"><!--__I18N_p2_cap1__--></figcaption>
           </figure>
           <figure>
-            <a href="assets/research/hssc_fig2_moderation.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/hssc_fig2_moderation.png" alt="Institutional moderation: in-migrant share shifts the marginal net effect curve"></a>
+            <a href="assets/research/hssc_fig2_moderation.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/research/hssc_fig2_moderation.png" alt="Institutional moderation: in-migrant share shifts the marginal net effect curve" width="5908" height="4084"></a>
             <figcaption data-i18n="p2_cap2"><!--__I18N_p2_cap2__--></figcaption>
           </figure>
         </div>
-
         <div class="fig-bars" data-i18n="p2_bars"><!--__I18N_p2_bars__--></div>
-
         <div class="flow" data-i18n="p2_flow"><!--__I18N_p2_flow__--></div>
-
         <p class="fig-title" data-i18n="p2_mid"><!--__I18N_p2_mid__--></p>
         <div class="mech" data-i18n="p2_mech"><!--__I18N_p2_mech__--></div>
-
         <ul class="s-key" data-i18n="p2_key"><!--__I18N_p2_key__--></ul>
-
-        
       </div>
     </article>
 
-    <!-- ===== Paper 3: Generative AI ===== -->
-    <article class="paper card study" data-tags="wp" data-reveal>
-      <div class="p-top">
-        <span class="title" data-expand data-i18n="p3_t"><!--__I18N_p3_t__--></span>
-        <span class="badge wp" data-i18n="b_wp"><!--__I18N_b_wp__--></span>
-      </div>
-
-      <div class="study-body">
-        <p class="question" data-i18n="p3_q"><!--__I18N_p3_q__--></p>
-
-        <div class="s-meta" data-i18n="p3_meta"><!--__I18N_p3_meta__--></div>
-
-        
-
-        <p class="abstract" data-i18n="p3_abs"><!--__I18N_p3_abs__--></p>
-
-<div class="flow" data-i18n="p3_flow"><!--__I18N_p3_flow__--></div>
-
-        <ul class="s-key" data-i18n="p3_key"><!--__I18N_p3_key__--></ul>
-
-        
-      </div>
-    </article>
-
-    <!-- ===== ICM competition paper ===== -->
-    <article class="paper card study" data-tags="award" data-reveal>
-      <div class="p-top">
-        <span class="title" data-expand data-i18n="icm_t"><!--__I18N_icm_t__--></span>
+    <!-- ===== 竞赛论文 ===== -->
+    <article class="paper compact" data-tags="award" data-reveal>
+      <aside class="rail">
         <span class="badge award" data-i18n="b_icm"><!--__I18N_b_icm__--></span>
+      </aside>
+      <div class="paper-main">
+        <div class="p-top"><span class="title" data-i18n="icm_t"><!--__I18N_icm_t__--></span></div>
+        <p class="desc" data-i18n="icm_desc"><!--__I18N_icm_desc__--></p>
       </div>
-      <p class="desc" data-i18n="icm_desc"><!--__I18N_icm_desc__--></p>
-      <div class="study-body" hidden data-i18n="icm_body"><!--__I18N_icm_body__--></div>
     </article>
-
-    <h2 class="sec-title" data-reveal data-i18n="sec_phd"><!--__I18N_sec_phd__--></h2>
-    <div class="card phd" data-reveal>
-      <p style="margin-top:0;" data-i18n="phd"><!--__I18N_phd__--></p>
-    </div>
   </section>
 
-  <!-- ============ Education ============ -->
+  <!-- ============ 教育 ============ -->
   <section id="education">
     <h2 class="sec-title" data-reveal data-i18n="sec_edu"><!--__I18N_sec_edu__--></h2>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="edu_h1"><!--__I18N_edu_h1__--></div>
-      <div class="sub" data-i18n="edu_m"><!--__I18N_edu_m__--></div>
+    <div class="t-item" data-reveal>
+      <div class="t-body"><div class="head" data-i18n="edu_h1"><!--__I18N_edu_h1__--></div>
+      <div class="sub" data-i18n="edu_m"><!--__I18N_edu_m__--></div></div>
     </div>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="edu_h2"><!--__I18N_edu_h2__--></div>
-      <div class="sub" data-i18n="edu_b"><!--__I18N_edu_b__--></div>
+    <div class="t-item" data-reveal>
+      <div class="t-body"><div class="head" data-i18n="edu_h2"><!--__I18N_edu_h2__--></div>
+      <div class="sub" data-i18n="edu_b"><!--__I18N_edu_b__--></div></div>
     </div>
   </section>
 
-  <!-- ============ Experience ============ -->
+  <!-- ============ 经历 ============ -->
   <section id="experience">
     <h2 class="sec-title" data-reveal data-i18n="sec_exp"><!--__I18N_sec_exp__--></h2>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="exp_h1"><!--__I18N_exp_h1__--></div>
-      <ul data-i18n="exp_1"><!--__I18N_exp_1__--></ul>
+    <div class="t-item" data-reveal>
+      <div class="t-body">
+        <div class="head" data-i18n="exp_h1"><!--__I18N_exp_h1__--></div>
+        <ul data-i18n="exp_1"><!--__I18N_exp_1__--></ul>
+      </div>
     </div>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="exp_h2"><!--__I18N_exp_h2__--></div>
-      <ul data-i18n="exp_2"><!--__I18N_exp_2__--></ul>
+    <div class="t-item" data-reveal>
+      <div class="t-body">
+        <div class="head" data-i18n="exp_h2"><!--__I18N_exp_h2__--></div>
+        <ul data-i18n="exp_2"><!--__I18N_exp_2__--></ul>
+      </div>
     </div>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="exp_h3"><!--__I18N_exp_h3__--></div>
-      <ul data-i18n="exp_3"><!--__I18N_exp_3__--></ul>
+    <div class="t-item" data-reveal>
+      <div class="t-body">
+        <div class="head" data-i18n="exp_h3"><!--__I18N_exp_h3__--></div>
+        <ul data-i18n="exp_3"><!--__I18N_exp_3__--></ul>
+      </div>
     </div>
-    <div class="item card" data-reveal>
-      <div class="head" data-i18n="exp_h4"><!--__I18N_exp_h4__--></div>
-      <ul data-i18n="exp_4"><!--__I18N_exp_4__--></ul>
+    <div class="t-item" data-reveal>
+      <div class="t-body">
+        <div class="head" data-i18n="exp_h4"><!--__I18N_exp_h4__--></div>
+        <ul data-i18n="exp_4"><!--__I18N_exp_4__--></ul>
+      </div>
     </div>
   </section>
 
-  <!-- ============ Honors ============ -->
+  <!-- ============ 荣誉 ============ -->
   <section id="honors">
     <h2 class="sec-title" data-reveal data-i18n="sec_hon"><!--__I18N_sec_hon__--></h2>
-    <div class="item card" data-reveal>
-      <ul data-i18n="hon_l"><!--__I18N_hon_l__--></ul>
-    </div>
+    <ul class="hon-list" data-reveal data-i18n="hon_l"><!--__I18N_hon_l__--></ul>
   </section>
 
   <footer data-i18n="footer"><!--__I18N_footer__--></footer>
@@ -234,6 +225,7 @@
 <button id="toTop" class="to-top" title="Back to top" aria-label="Back to top">↑</button>
 <div id="toast" class="toast" hidden></div>
 
+<script src="js/citymap.js"></script>
 <script src="js/zh-i18n.js"></script>
 <script src="js/app.js"></script>
 </body>

@@ -1,4 +1,8 @@
 {
+ "nav_program": {
+  "en": "Doctoral",
+  "zh": "博士计划"
+ },
  "nav_research": {
   "en": "Research",
   "zh": "研究"
@@ -19,9 +23,13 @@
   "en": "M.A. Candidate in Applied Economics (Expected Graduate in Mar 2027)<br>East China University of Science and Technology, Shanghai",
   "zh": "应用经济学 硕士在读（2027年 3月 毕业）<br>华东理工大学 · 上海"
  },
+ "hero_dir": {
+  "en": "For my doctorate I study how generative AI is rewriting hiring — the experience thresholds, skills and wages employers ask for — measured across China's urban labour market.",
+  "zh": "博士阶段，我研究生成式 AI 如何改写招聘——雇主要求的经验门槛、技能与工资，如何在中国城市劳动力市场被重新定价。"
+ },
  "hero_int": {
-  "en": "Agglomeration &amp; household welfare · place-based industrial policy · generative AI &amp; labour markets · hukou segmentation · computational social science · quasi-experimental methods",
-  "zh": "集聚与家庭福利 · 地方产业政策 · 生成式AI与劳动力市场 · 户籍分割 · 准实验方法"
+  "en": "generative AI &amp; labour markets · technological change and skill demand · urban agglomeration &amp; household welfare · hukou segmentation · place-based industrial policy · quasi-experimental methods",
+  "zh": "生成式 AI 与劳动力市场 · 技术变革与技能需求 · 城市集聚与家庭福利 · 户籍分割 · 地方产业政策 · 准实验方法"
  },
  "cv_chip": {
   "en": "⬇ CV (PDF)",
@@ -38,6 +46,46 @@
  "st_gpa": {
   "en": "M.A. GPA",
   "zh": "硕士绩点"
+ },
+ "map_cap": {
+  "en": "China's prefecture cities, a stylised field — with the Hu Line (Heihe–Tengchong, 1935). Panel of my working paper: 170 cities × 99 occupations × 48 months, 2021–2024.",
+  "zh": "中国地级市（示意点阵），朱砂线为胡焕庸线（瑷珲—腾冲，1935）。工作论文面板：170 城 × 99 职业 × 48 个月，2021–2024。"
+ },
+ "sec_program": {
+  "en": "Proposed Doctoral Research",
+  "zh": "博士研究计划"
+ },
+ "prog_t": {
+  "en": "Generative AI does not just answer questions; it changes what employers ask of people. My doctoral research measures that shift: what happens to hiring requirements — experience thresholds, skill demands and the wages attached to them — across Chinese cities after ChatGPT turned generative AI into a general-purpose workplace tool.",
+  "zh": "生成式 AI 不只是回答问题，它在改变雇主要求于人什么。我的博士研究要测量这一转变：ChatGPT 让生成式 AI 成为通用工作工具之后，中国各城市的招聘要求——经验门槛、技能需求以及与之挂钩的工资——发生了什么。"
+ },
+ "prog_m1t": {
+  "en": "Measure",
+  "zh": "测量"
+ },
+ "prog_m1": {
+  "en": "Turn a decade of online job postings (2014–2026, ≈9 million ads) into comparable indicators — occupation maps, experience requirements, skill inventories — through an auditable, reproducible pipeline.",
+  "zh": "把十年在线招聘广告（2014–2026，约 900 万条）变成可比指标——职业映射、经验要求、技能清单——整条流水线可审计、可复现。"
+ },
+ "prog_m2t": {
+  "en": "Identify",
+  "zh": "识别"
+ },
+ "prog_m2": {
+  "en": "Treat the December 2022 release of ChatGPT as a quasi-natural experiment on a city × occupation × month panel: continuous-treatment DID, composition checks, event-study honesty.",
+  "zh": "把 2022 年 12 月 ChatGPT 的发布当作准自然实验，在城市 × 职业 × 月份面板上用连续处理 DID、构成检验与事件研究诚实性来识别因果。"
+ },
+ "prog_m3t": {
+  "en": "Explain",
+  "zh": "解释"
+ },
+ "prog_m3": {
+  "en": "Trace who is re-priced: which occupations tighten or loosen their requirements, and what the shift does to skill diversity and wage inequality.",
+  "zh": "追踪谁被重新定价：哪些职业收紧或放松了要求，这一转变又如何作用于技能多样性与工资不平等。"
+ },
+ "prog_note": {
+  "en": "Proposed doctoral direction — the working paper below is its empirical foundation.",
+  "zh": "拟议博士方向——下方的工作论文是它的实证基础。"
  },
  "sec_research": {
   "en": "Research",
@@ -59,21 +107,49 @@
   "en": "Competition",
   "zh": "竞赛论文"
  },
- "p1_t": {
-  "en": "Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China",
-  "zh": "开发区政策、产业集聚与居民收入：来自中国的证据"
+ "b_wp": {
+  "en": "Working Paper",
+  "zh": "工作论文"
+ },
+ "p3_meta": {
+  "en": "<div><span class=\"lab\">data</span>170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)</div><div><span class=\"lab\">design</span>Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div><div><span class=\"lab\">exposure</span>GPT-4 occupation-level AI exposure index (PKU × Zhaopin)</div>",
+  "zh": "<div><span class=\"lab\">数据</span>170 城 × 99 职业 × 月度，2021.01–2024.12（约 12 万观测，在线招聘平台）</div><div><span class=\"lab\">设计</span>连续处理 DID（ChatGPT，2022.12）· 中介分析 · 分位数回归</div><div><span class=\"lab\">暴露度</span>GPT-4 职业层面 AI 暴露度指数（北大 × 智联）</div>"
+ },
+ "p3_t": {
+  "en": "The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market",
+  "zh": "生成式AI暴露对技能多样性与工资不平等的影响：来自中国城市—职业劳动力市场的证据"
+ },
+ "p3_q": {
+  "en": "Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:\n          <b>convergence within occupations, divergence between occupations, and selective equalization of wages</b>.",
+  "zh": "生成式AI是拉平者，还是新的不平等制造者？从技能多样性的视角看，两者皆是：<b>职业内收敛、职业间分化、工资“选择性均等化”</b>。"
+ },
+ "p3_abs": {
+  "en": "<strong>Abstract —</strong> The public release of ChatGPT in December 2022 marked the transition of generative AI from a niche technology to a widely deployable general-purpose tool. Exploiting this quasi-natural experiment, we construct a city × occupation × month panel from January 2021 to December 2024 using job postings from China's major online recruitment platforms, and employ a continuous-treatment difference-in-differences framework to identify the causal effects of generative AI exposure on skill diversity and wage inequality. We find: (1) AI exposure significantly reduces within-occupation skill diversity (β₂ = −0.054, p &lt; 0.001) but increases between-occupation skill diversity (β₂ = 0.172, p &lt; 0.001) after ChatGPT's release, revealing a \"convergence-within, divergence-between\" dual pattern; (2) the wage Gini coefficient declines with AI exposure (β₂ = −0.041, p = 0.017), but quantile regression reveals this equalizing effect concentrates at lower quantiles while vanishing at higher quantiles, confirming a \"selective equalization\" hypothesis; (3) mediation analysis shows that general auxiliary skill displacement mediates within-occupation diversity decline, while occupation-specific auxiliary skill expansion mediates between-occupation diversity divergence; (4) spatial heterogeneity indicates effects are most pronounced in high-GDP cities and medium-exposure industries.",
+  "zh": "<strong>摘要 ——</strong> 2022 年 12 月 ChatGPT 的公开发布，标志着生成式AI从小众技术走向可广泛部署的通用工具。利用这一准自然实验，本文用 2021 年 1 月至 2024 年 12 月中国主流在线招聘平台的岗位数据构建城市 × 职业 × 月面板，采用连续处理双重差分识别生成式AI暴露对技能多样性与工资不平等的影响。研究发现：（1）AI 暴露显著降低职业内技能多样性（β₂=−0.054，p&lt;0.001），却提高职业间技能多样性（β₂=0.172，p&lt;0.001），呈现“职业内收敛、职业间分化”的双重模式；（2）工资基尼随 AI 暴露下降（β₂=−0.041，p=0.017），但分位数回归显示该均等化效应集中于低分位、在高分位消失，支持“选择性均等化”假说；（3）中介分析显示通用辅助技能替代中介职业内多样性下降，职业专属辅助技能扩张中介职业间分化；（4）异质性分析表明效应在高 GDP 城市与中等暴露行业最为明显。"
+ },
+ "p3_flow": {
+  "en": "<div class=\"flow-box\"><b>GenAI exposure ↑<br><small>(ChatGPT, 12/2022)</small></b></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box\">General auxiliary skills displaced <small>α₂ −0.009***</small></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box bad\"><b>Within-occupation diversity ↓ −0.054***</b></div>\n          <div class=\"arrow\">∥</div>\n          <div class=\"flow-box\">Occupation-specific auxiliary skills reshaped</div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box ok\"><b>Between-occupation diversity ↑ +0.172***</b></div>\n          <div class=\"flow-note\">\"Convergence within, divergence between\" plus selective equalization: the Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</div>",
+  "zh": "<div class=\"flow-box\"><b>GenAI 暴露度 ↑<br><small>（ChatGPT，2022.12）</small></b></div><div class=\"arrow\">→</div><div class=\"flow-box\">通用辅助技能被替代 <small>α₂ −0.009***</small></div><div class=\"arrow\">→</div><div class=\"flow-box bad\"><b>职业内多样性 ↓ −0.054***</b></div><div class=\"arrow\">∥</div><div class=\"flow-box\">职业专属辅助技能重组</div><div class=\"arrow\">→</div><div class=\"flow-box ok\"><b>职业间多样性 ↑ +0.172***</b></div><div class=\"flow-note\">“职业内收敛、职业间分化”＋选择性均等化：工资基尼系数 ↓ −0.041**，压缩来自低端工资抬升（p90–p10 差距 −0.800**）。</div>"
+ },
+ "p3_key": {
+  "en": "<li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li>\n          <li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li>\n          <li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li>\n          <li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li>",
+  "zh": "<li><b>收敛-分化双模式：</b>ChatGPT 发布后，职业内技能多样性 ↓ −0.054***，职业间多样性 ↑ +0.172***。</li><li><b>选择性均等化：</b>工资基尼 ↓ −0.041**；分位数上 +0.116***（p10）→ +0.055***（p50）→ −0.040*（p90）。</li><li><b>机制：</b>通用辅助技能被替代中介职业内收敛；职业专属辅助技能扩张中介职业间分化（bootstrap 置信区间不含 0）。</li><li><b>异质性：</b>高 GDP 城市职业间分化最强（Q4：0.337***）；工资均等在中等 GDP 城市最明显。</li>"
  },
  "b_jrs": {
   "en": "Revised &amp; Submitting · JRS",
   "zh": "修改后在投 · JRS"
  },
+ "p1_meta": {
+  "en": "<div><span class=\"lab\">data</span>2000–2017 county panel · 2,598 provincial+ zones · 4,455 county-year observations</div><div><span class=\"lab\">design</span>Staggered DID → CSDID · PSM · event study · Oster δ</div>",
+  "zh": "<div><span class=\"lab\">数据</span>2000–2017 县级面板 · 2,598 个省级及以上开发区 · 4,455 个县—年观测</div><div><span class=\"lab\">设计</span>交错 DID → CSDID · PSM · 事件研究 · Oster δ</div>"
+ },
+ "p1_t": {
+  "en": "Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China",
+  "zh": "开发区政策、产业集聚与居民收入：来自中国的证据"
+ },
  "p1_q": {
   "en": "When local governments attract firms into development zones with tax preferences rather than genuine market agglomeration,\n          do <em>households</em> end up paying for the expansion of industry? This paper says yes.",
   "zh": "当地方政府用税收优惠、而非真实的市场集聚把企业“请”进开发区时，为产业扩张买单的，会不会是居民部门？本文的答案是：会。"
- },
- "p1_meta": {
-  "en": "<span class=\"lab\">Data：</span> 2000–2017 county panel · 2,598 provincial+ zones · 4,455 county-year observations<div><span class=\"lab\">Design：</span> Staggered DID → CSDID · PSM · event study · Oster δ</div>",
-  "zh": "<span class=\"lab\">数据：</span> 2000–2017 年县域面板 · 2,598 个省级及以上开发区 · 4,455 县-年观测值<div><span class=\"lab\">方法：</span> 交错 DID → CSDID · PSM · 事件研究 · Oster δ</div>"
  },
  "p1_abs": {
   "en": "<strong>Abstract —</strong> China's development zones, established to expand industrial capacity, have been a central policy tool of local governments, but their impact on household income remains poorly understood. We construct a three-sector conceptual framework of households, government, and enterprises to examine how development zones affect the growth of per capita disposable income. Using county-level panel data from 2000 to 2017, we find that development zones significantly reduce per capita disposable income by approximately 1.68%. Zones attract firms primarily through policy-induced tax-preference effects rather than market agglomeration. The expansion of above-scale enterprise output partially mediates the negative effects on households. The adverse effect is larger in fiscally pressured counties. These findings highlight the distributional consequences of place-based industrial policies.",
@@ -111,21 +187,21 @@
   "en": "<li><b>−1.68%***</b> decline in county per-capita disposable income after zone establishment; robust in CSDID (−1.96%) and PSM (−1.96%).</li>\n          <li><b>Mediator — firm output growth:</b> zones raise above-scale enterprise output growth by <b>+7%***</b>; because attraction is tax-preference-led, fiscal spending flows more toward tax incentives targeting firms, compressing livelihood expenditures that benefit residents — the faster firm output grows, the lower residents' disposable income actually becomes.</li>\n          <li><b>Heterogeneity:</b> fiscal pressure amplifies the loss (high-pressure −8.64%*** vs low-pressure −1.18%*, ≈7×; none in capital cities); the effect concentrates in 2004–06 cleanup cohorts and high-growth counties, and is not a migrant-composition artifact.</li>",
   "zh": "<li><b>−1.68%***</b>：设立开发区使县域人均可支配收入显著下降；CSDID（−1.96%）与 PSM（−1.96%）稳健。</li><li><b>中介 —— 企业产出增长：</b>开发区使规上企业产出增长提高 <b>+7%***</b>；由于吸引为税收优惠主导，财政支出更多流向针对企业的税收优惠，压缩了有利于居民的民生性支出——企业产出增长越快，居民可支配收入反而越低。</li><li><b>异质性：</b>财政压力放大损失（高压力县 −8.64%*** vs 低压力县 −1.18%*，约 7 倍；省会城市无显著效应）；负效应集中于 2004–2006 清理期设区县与高增长县，且非移民机械构成所致。</li>"
  },
- "p2_t": {
-  "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities ↗",
-  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割 ↗"
- },
  "b_hssc": {
   "en": "R&amp;R · HSSC",
   "zh": "修改再审 · HSSC"
  },
+ "p2_meta": {
+  "en": "<div><span class=\"lab\">data</span>226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)</div><div><span class=\"lab\">design</span>TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div>",
+  "zh": "<div><span class=\"lab\">数据</span>胡焕庸线以南 226 市，2003–2022（3,131 观测）＋ CHFS 2017/2019（19,417 户家庭）</div><div><span class=\"lab\">设计</span>TWFE · IV（1820 历史密度）· 二次型 · 四户籍组回归</div>"
+ },
+ "p2_t": {
+  "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities ↗",
+  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割 ↗"
+ },
  "p2_q": {
   "en": "Population Agglomeration is a production engine but not automatically a consumption engine: cities have integrated migrants into <em>production</em>\n          while leaving them outside the arrangements that turn urban location into <em>consumption</em>.",
   "zh": "人口集聚是生产的引擎，却未必是消费的引擎：城市把移民接入了“生产”，却把他们挡在将城市区位转化为“消费”的制度安排之外。"
- },
- "p2_meta": {
-  "en": "<span class=\"lab\">Data</span> 226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)<div><span class=\"lab\">Design</span> TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div>",
-  "zh": "<span class=\"lab\">数据：</span> 胡焕庸线以南 226 城，2003–2022（3,131 观测）+ CHFS 2017/2019（19,417 户）<div><span class=\"lab\">方法：</span> 双向固定效应 · IV（1820 历史密度）· 二次项 · 四类户籍组回归</div>"
  },
  "p2_abs": {
   "en": "<strong>Abstract —</strong> Population agglomeration is widely regarded as an engine of growth, yet in China it has coexisted with a persistently low household consumption share. This paper documents a missing consumption dividend of density and traces it to exclusionary urbanization: cities have integrated migrants into production while leaving them partially outside the arrangements that convert urban income and location into consumption. Using a panel of 226 Chinese cities over 2003–2022, the net effect of population density on per-capita consumption follows an inverted U with a turning point near 256 people per km²; roughly three-quarters of city-years lie on the downward-sloping segment, and instrumenting density with historical (1820) density amplifies the negative effect. Household evidence from the CHFS shows the non-housing consumption response to city tier is positive for local-hukou households, weaker for non-local non-agricultural households, and absent for non-local agricultural households — who bear housing costs that rise for everyone while being denied the wage premium that agglomeration generates.",
@@ -159,57 +235,17 @@
   "en": "<li><b>Macro pattern:</b>&nbsp;population agglomeration–household consumption is an inverted U (turning point ≈ 256 people/km²; 74.2% of city-years on the downward segment); linear estimate −0.120%, amplified to <b>−0.694***</b> when density is instrumented by 1820 historical density.</li>\n          <li><b>City-level moderation:</b> the negative density effect strengthens where net in-migrant shares are higher (density × in-migrant share −0.075***) — the institutional imprint of exclusion.</li>",
   "zh": "<li><b>宏观规律：</b>密度–消费呈倒 U（拐点 ≈256 人/km²；74.2% 城市-年在下行段）；线性估计 −0.120%，以 1820 年历史密度为工具变量后放大至 <b>−0.694***</b>。</li><li><b>城市层调节：</b>净流入人口占比越高，密度的负效应越强（密度×移民占比 −0.075***）——排斥在城市层面的制度印记。</li>"
  },
- "p3_t": {
-  "en": "The Impact of Generative AI Exposure on Skill Diversity and Wage Inequality: Evidence from China's City–Occupation Labor Market",
-  "zh": "生成式AI暴露对技能多样性与工资不平等的影响：来自中国城市—职业劳动力市场的证据"
- },
- "b_wp": {
-  "en": "Working Paper",
-  "zh": "工作论文"
- },
- "p3_q": {
-  "en": "Is generative AI an equalizer or a new maker of inequality? Through the lens of <em>skill diversity</em>, the answer is both:\n          <b>convergence within occupations, divergence between occupations, and selective equalization of wages</b>.",
-  "zh": "生成式AI是拉平者，还是新的不平等制造者？从技能多样性的视角看，两者皆是：<b>职业内收敛、职业间分化、工资“选择性均等化”</b>。"
- },
- "p3_meta": {
-  "en": "<span class=\"lab\">Data：</span> 170 cities × 99 occupations × month, 2021.01–2024.12 (~120,000 obs, online job postings)<div><span class=\"lab\">Design：</span> Continuous-treatment DID (ChatGPT, Dec 2022) · mediation · quantile regression</div><div><span class=\"lab\">Exposure：</span> GPT-4 occupation-level AI exposure index (PKU × Zhaopin)</div>",
-  "zh": "<span class=\"lab\">数据：</span> 170 城 × 99 职业 × 月，2021.01–2024.12（约 12 万观测，在线招聘）<div><span class=\"lab\">方法：</span> 连续处理 DID（ChatGPT，2022.12 为准自然实验）· 中介 · 分位数回归</div><div><span class=\"lab\">暴露度：</span> GPT-4 职业级 AI 暴露指数（北大国发院 × 智联）</div>"
- },
- "p3_abs": {
-  "en": "<strong>Abstract —</strong> The public release of ChatGPT in December 2022 marked the transition of generative AI from a niche technology to a widely deployable general-purpose tool. Exploiting this quasi-natural experiment, we construct a city × occupation × month panel from January 2021 to December 2024 using job postings from China's major online recruitment platforms, and employ a continuous-treatment difference-in-differences framework to identify the causal effects of generative AI exposure on skill diversity and wage inequality. We find: (1) AI exposure significantly reduces within-occupation skill diversity (β₂ = −0.054, p &lt; 0.001) but increases between-occupation skill diversity (β₂ = 0.172, p &lt; 0.001) after ChatGPT's release, revealing a \"convergence-within, divergence-between\" dual pattern; (2) the wage Gini coefficient declines with AI exposure (β₂ = −0.041, p = 0.017), but quantile regression reveals this equalizing effect concentrates at lower quantiles while vanishing at higher quantiles, confirming a \"selective equalization\" hypothesis; (3) mediation analysis shows that general auxiliary skill displacement mediates within-occupation diversity decline, while occupation-specific auxiliary skill expansion mediates between-occupation diversity divergence; (4) spatial heterogeneity indicates effects are most pronounced in high-GDP cities and medium-exposure industries.",
-  "zh": "<strong>摘要 ——</strong> 2022 年 12 月 ChatGPT 的公开发布，标志着生成式AI从小众技术走向可广泛部署的通用工具。利用这一准自然实验，本文用 2021 年 1 月至 2024 年 12 月中国主流在线招聘平台的岗位数据构建城市 × 职业 × 月面板，采用连续处理双重差分识别生成式AI暴露对技能多样性与工资不平等的影响。研究发现：（1）AI 暴露显著降低职业内技能多样性（β₂=−0.054，p&lt;0.001），却提高职业间技能多样性（β₂=0.172，p&lt;0.001），呈现“职业内收敛、职业间分化”的双重模式；（2）工资基尼随 AI 暴露下降（β₂=−0.041，p=0.017），但分位数回归显示该均等化效应集中于低分位、在高分位消失，支持“选择性均等化”假说；（3）中介分析显示通用辅助技能替代中介职业内多样性下降，职业专属辅助技能扩张中介职业间分化；（4）异质性分析表明效应在高 GDP 城市与中等暴露行业最为明显。"
- },
- "p3_flow": {
-  "en": "<div class=\"flow-box\"><b>GenAI exposure ↑<br><small>(ChatGPT, 12/2022)</small></b></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box\">General auxiliary skills displaced <small>α₂ −0.009***</small></div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box bad\"><b>Within-occupation diversity ↓ −0.054***</b></div>\n          <div class=\"arrow\">∥</div>\n          <div class=\"flow-box\">Occupation-specific auxiliary skills reshaped</div>\n          <div class=\"arrow\">→</div>\n          <div class=\"flow-box ok\"><b>Between-occupation diversity ↑ +0.172***</b></div>\n          <div class=\"flow-note\">\"Convergence within, divergence between\" plus selective equalization: the Gini falls −0.041**, with compression driven by lower-end wage gains (p90–p10 gap −0.800**).</div>",
-  "zh": "<div class=\"flow-box\"><b>GenAI 暴露度 ↑<br><small>（ChatGPT，2022.12）</small></b></div><div class=\"arrow\">→</div><div class=\"flow-box\">通用辅助技能被替代 <small>α₂ −0.009***</small></div><div class=\"arrow\">→</div><div class=\"flow-box bad\"><b>职业内多样性 ↓ −0.054***</b></div><div class=\"arrow\">∥</div><div class=\"flow-box\">职业专属辅助技能重组</div><div class=\"arrow\">→</div><div class=\"flow-box ok\"><b>职业间多样性 ↑ +0.172***</b></div><div class=\"flow-note\">“职业内收敛、职业间分化”＋选择性均等化：工资基尼系数 ↓ −0.041**，压缩来自低端工资抬升（p90–p10 差距 −0.800**）。</div>"
- },
- "p3_key": {
-  "en": "<li><b>Convergence-within, divergence-between:</b> within-occupation skill diversity ↓ −0.054*** while between-occupation diversity ↑ +0.172*** after ChatGPT's release.</li>\n          <li><b>Selective equalization:</b> wage Gini ↓ −0.041**; by quantile, +0.116*** (p10) → +0.055*** (p50) → −0.040* (p90).</li>\n          <li><b>Mechanisms:</b> general auxiliary-skill displacement mediates within-occupation convergence; occupation-specific auxiliary-skill expansion mediates between-occupation divergence (bootstrap CIs exclude zero).</li>\n          <li><b>Heterogeneity:</b> between-occupation divergence is strongest in high-GDP cities (Q4: 0.337***); wage equalization is most visible in medium-GDP cities.</li>",
-  "zh": "<li><b>收敛-分化双模式：</b>ChatGPT 发布后，职业内技能多样性 ↓ −0.054***，职业间多样性 ↑ +0.172***。</li><li><b>选择性均等化：</b>工资基尼 ↓ −0.041**；分位数上 +0.116***（p10）→ +0.055***（p50）→ −0.040*（p90）。</li><li><b>机制：</b>通用辅助技能被替代中介职业内收敛；职业专属辅助技能扩张中介职业间分化（bootstrap 置信区间不含 0）。</li><li><b>异质性：</b>高 GDP 城市职业间分化最强（Q4：0.337***）；工资均等在中等 GDP 城市最明显。</li>"
+ "b_icm": {
+  "en": "ICM 2023 · Meritorious Winner (Top 13%)",
+  "zh": "ICM 2023 · 特等奖提名（前 13%）"
  },
  "icm_t": {
   "en": "Regional Development: Both the Creator and Acceptor of Light Pollution",
   "zh": "区域发展：光污染的制造者与承受者"
  },
- "b_icm": {
-  "en": "ICM 2023 · Meritorious Winner (Top 13%)",
-  "zh": "ICM 2023 · 特等奖提名（前 13%）"
- },
  "icm_desc": {
   "en": "Modeling-competition paper on who creates and who absorbs light pollution in regional development; responsible for framework design, variable construction, and English writing (2011–2019 city panel).",
   "zh": "建模竞赛论文：区域发展既是光污染的制造者也是承受者。负责研究框架搭建、变量测算与英文撰写（2011–2019 地级市面板）。"
- },
- "icm_body": {
-  "en": "<ul class=\"s-key\">\n          <li><b>Question:</b> regional development is simultaneously the creator and the acceptor of light pollution — the light pollution of developed regions spills over to their neighbors.</li>\n          <li><b>Work:</b> modeling and measurement on a 2011–2019 Chinese prefecture-level panel; framework, variable construction, result interpretation, and English paper writing.</li>\n          <li><b>Recognition:</b> Meritorious Winner (Top 13%), 2023 ICM / MCM.</li>\n        </ul>",
-  "zh": "<ul class=\"s-key\"><li><b>问题：</b>区域发展同时是光污染的制造者与承受者——发达地区的光污染向邻近地区溢出。</li><li><b>工作：</b>基于 2011–2019 中国地级市面板建模与测度；负责框架、变量构造、结果解释与英文写作。</li><li><b>成绩：</b>2023 年 ICM/MCM 特等奖提名（前 13%）。</li></ul>"
- },
- "sec_phd": {
-  "en": "Proposed PhD Research",
-  "zh": "博士研究计划"
- },
- "phd": {
-  "en": "<strong>Generative AI, Skill Diversity, and Wage Inequality: A Computational Social Science Study of China's Urban Labor Market.</strong> This proposal extends my working paper into sociology: using ChatGPT's December 2022 release as a quasi-natural experiment, it examines how generative AI reshapes the skill composition and wage inequality across 170 Chinese cities. Skill diversity within and between occupations is characterized through PPMI-based skill co-occurrence networks, integrating economics' task model (Autor et al., 2003) with sociology's occupational closure (Weeden &amp; Grusky, 2005; Abbott, 1988) and labor process theory (Braverman, 1974). Empirical strategy: continuous-treatment DID, mediation analysis, and quantile regression on a city × occupation × month panel (~120,000 observations; the Python pipeline is complete).",
-  "zh": "<strong>生成式AI、技能多样性与工资不平等：中国城市劳动力市场的计算社会学研究。</strong>该计划将工作论文议题拓展至社会学：以 ChatGPT 2022 年发布为准自然实验，考察生成式AI如何重塑 170 座中国城市的技能构成与工资不平等，采用基于 PPMI 的技能共现网络刻画职业内与职业间技能多样性，融合经济学的任务模型（Autor 等，2003）与社会学的职业封闭（Weeden &amp; Grusky, 2005；Abbott, 1988）、劳动过程理论（Braverman, 1974）。实证策略：连续处理 DID、中介分析与分位数回归，样本为城市 × 职业 × 月面板（约 12 万观测；Python 流水线已完成）。"
  },
  "sec_edu": {
   "en": "Education",

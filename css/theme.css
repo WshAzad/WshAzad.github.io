@@ -1,11 +1,11 @@
 /* AUTO-GENERATED 由 tools/build.mjs 从 theme.json 生成 — 请勿手改，改 theme.json 或用编辑台 */
 :root {
-  --fs-root: 100%;
-  --lh-body: 1.5;
-  --lh-h1: 1.2;
+  --fs-root: 105%;
+  --lh-body: 1.62;
+  --lh-h1: 1.12;
   --scale-h1: 1;
   --scale-h2: 1;
-  --wrap-max: 890px;
-  --font-body: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
-  --font-display: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+  --wrap-max: 1080px;
+  --font-body: Charter, "Bitstream Charter", Cambria, Georgia, "Songti SC", "STSong", "SimSun", serif;
+  --font-display: Charter, "Bitstream Charter", Cambria, Georgia, "Songti SC", "STSong", "SimSun", serif;
 }
