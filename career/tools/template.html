@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Shuhan Wang | Data &amp; Industry Research — Job Profile</title>
+<title>Shuhan Wang | Industry Research, Data Analysis &amp; Data Products</title>
 <meta
   name="description"
-  content="Shuhan Wang — M.A. in Applied Economics (ECUST). Data analysis, industry & policy research, AI-assisted delivery. Looking for analyst / industry-research / data-product roles."
+  content="Shuhan Wang — M.A. candidate in Applied Economics. Industry research, causal analysis, country data, and AI-assisted data-product delivery."
 />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1526'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23d9a05b'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css" />
-<link rel="stylesheet" href="css/theme.css" />
+<link rel="stylesheet" href="css/style.css?v=4" />
+<link rel="stylesheet" href="css/theme.css?v=4" />
+<link rel="stylesheet" href="css/editorial.css?v=1" />
 </head>
 <body>
 <header class="nav solid" id="nav">
@@ -33,22 +34,33 @@
 </header>
 
 <main class="wrap" id="top">
-  <!-- ============ Hero（浅色求职版） ============ -->
+  <!-- ============ Hero（求职站） ============ -->
   <section class="hero light">
     <div class="hero-inner">
-      <div class="hero-id" data-reveal>
+      <div class="hero-heading" data-reveal>
         <div class="hero-photo"><img src="../assets/photo.png" alt="Photo of Shuhan Wang" class="photo" /></div>
         <div class="hero-name">
+          <p class="availability" data-i18n="hero_availability"><!--__I18N_hero_availability__--></p>
           <h1 data-i18n="h1"><!--__I18N_h1__--></h1>
           <p class="role" data-i18n="hero_role"><!--__I18N_hero_role__--></p>
         </div>
       </div>
-      <p class="hero-dir" data-reveal data-i18n="hero_int"><!--__I18N_hero_int__--></p>
-      <div class="contact" data-reveal>
-        <a class="chip" id="emailChip" href="mailto:20003003@mail.ecust.edu.cn" data-i18n="contact_email"><!--__I18N_contact_email__--></a>
-        <a class="chip" href="assets/resumes/Resume_EN.pdf?v=70d3a8a2" download data-i18n="dl_en"><!--__I18N_dl_en__--></a>
-        <a class="chip" href="assets/resumes/Resume_CN.pdf?v=bc472593" download data-i18n="dl_cn"><!--__I18N_dl_cn__--></a>
-        <a class="chip" href="assets/resumes/Cover_Letter_EN.pdf?v=ad508094" download data-i18n="dl_cl"><!--__I18N_dl_cl__--></a>
+
+      <div class="hero-layout">
+        <div class="hero-main">
+          <p class="hero-track" data-reveal data-i18n="hero_track"><!--__I18N_hero_track__--></p>
+          <p class="hero-dir" data-reveal data-i18n="hero_int"><!--__I18N_hero_int__--></p>
+          <div class="contact" data-reveal>
+            <a class="chip primary" href="assets/resumes/Resume_EN.pdf?v=70d3a8a2" download data-i18n="dl_en"><!--__I18N_dl_en__--></a>
+            <a class="chip" href="assets/resumes/Resume_CN.pdf?v=bc472593" download data-i18n="dl_cn"><!--__I18N_dl_cn__--></a>
+            <a class="chip ghost" href="#research" data-i18n="view_work"><!--__I18N_view_work__--></a>
+          </div>
+        </div>
+
+        <aside class="hero-proof" data-reveal aria-label="Career highlights">
+          <div><strong>3.91</strong><span data-i18n="proof_gpa"><!--__I18N_proof_gpa__--></span></div>
+          <div><strong>2</strong><span data-i18n="proof_rr"><!--__I18N_proof_rr__--></span></div>
+        </aside>
       </div>
     </div>
   </section>
@@ -56,11 +68,25 @@
   <!-- ============ About / strengths ============ -->
   <section id="about">
     <h2 class="sec-title" data-reveal data-i18n="sec_about"><!--__I18N_sec_about__--></h2>
-    <div class="item card" data-reveal data-i18n="about_1"><!--__I18N_about_1__--></div>
+    <div class="about-layout">
+      <p class="about-lead" data-reveal data-i18n="about_1"><!--__I18N_about_1__--></p>
+      <div class="about-index" data-reveal aria-label="Core workflow">
+        <span data-i18n="workflow_1"><!--__I18N_workflow_1__--></span>
+        <span data-i18n="workflow_2"><!--__I18N_workflow_2__--></span>
+        <span data-i18n="workflow_3"><!--__I18N_workflow_3__--></span>
+        <span data-i18n="workflow_4"><!--__I18N_workflow_4__--></span>
+      </div>
+    </div>
     <div class="strengths" data-reveal>
-      <div class="card" data-i18n="s1"><!--__I18N_s1__--></div>
-      <div class="card" data-i18n="s2"><!--__I18N_s2__--></div>
-      <div class="card" data-i18n="s3"><!--__I18N_s3__--></div>
+      <article class="strength-card" data-i18n="s1">
+        <!--__I18N_s1__-->
+      </article>
+      <article class="strength-card" data-i18n="s2">
+        <!--__I18N_s2__-->
+      </article>
+      <article class="strength-card" data-i18n="s3">
+        <!--__I18N_s3__-->
+      </article>
     </div>
   </section>
 
@@ -84,36 +110,53 @@
   <!-- ============ Experience ============ -->
   <section id="experience">
     <h2 class="sec-title" data-reveal data-i18n="sec_exp"><!--__I18N_sec_exp__--></h2>
-    <div class="t-item" data-reveal>
-      <div class="t-body">
-        <div class="head" data-i18n="e1_head"><!--__I18N_e1_head__--></div>
-        <ul data-i18n="e1_b"><!--__I18N_e1_b__--></ul>
-      </div>
-    </div>
-    <div class="t-item" data-reveal>
-      <div class="t-body">
-        <div class="head" data-i18n="e2_head"><!--__I18N_e2_head__--></div>
-        <ul data-i18n="e2_b"><!--__I18N_e2_b__--></ul>
-      </div>
-    </div>
-    <div class="t-item" data-reveal>
-      <div class="t-body">
-        <div class="head" data-i18n="e3_head"><!--__I18N_e3_head__--></div>
-        <ul data-i18n="e3_b"><!--__I18N_e3_b__--></ul>
-      </div>
-    </div>
-    <div class="t-item" data-reveal>
-      <div class="t-body">
-        <div class="head" data-i18n="e4_head"><!--__I18N_e4_head__--></div>
-        <ul data-i18n="e4_b"><!--__I18N_e4_b__--></ul>
-      </div>
+    <div class="experience-list">
+      <article class="t-item" data-reveal>
+        <div class="t-body">
+          <div class="head" data-i18n="e1_head"><!--__I18N_e1_head__--></div>
+          <p class="exp-summary" data-i18n="e1_summary"><!--__I18N_e1_summary__--></p>
+          <div class="exp-output" data-i18n="e1_output"><!--__I18N_e1_output__--></div>
+          <ul data-i18n="e1_b"><!--__I18N_e1_b__--></ul>
+        </div>
+      </article>
+      <article class="t-item" data-reveal>
+        <div class="t-body">
+          <div class="head" data-i18n="e2_head"><!--__I18N_e2_head__--></div>
+          <p class="exp-summary" data-i18n="e2_summary"><!--__I18N_e2_summary__--></p>
+          <div class="exp-output" data-i18n="e2_output"><!--__I18N_e2_output__--></div>
+          <ul data-i18n="e2_b"><!--__I18N_e2_b__--></ul>
+        </div>
+      </article>
+      <article class="t-item" data-reveal>
+        <div class="t-body">
+          <div class="head" data-i18n="e3_head"><!--__I18N_e3_head__--></div>
+          <p class="exp-summary" data-i18n="e3_summary"><!--__I18N_e3_summary__--></p>
+          <div class="exp-output" data-i18n="e3_output"><!--__I18N_e3_output__--></div>
+          <ul data-i18n="e3_b"><!--__I18N_e3_b__--></ul>
+        </div>
+      </article>
+      <article class="t-item" data-reveal>
+        <div class="t-body">
+          <div class="head" data-i18n="e4_head"><!--__I18N_e4_head__--></div>
+          <p class="exp-summary" data-i18n="e4_summary"><!--__I18N_e4_summary__--></p>
+          <div class="exp-output" data-i18n="e4_output"><!--__I18N_e4_output__--></div>
+          <ul data-i18n="e4_b"><!--__I18N_e4_b__--></ul>
+        </div>
+      </article>
     </div>
   </section>
 
   <!-- ============ Research ============ -->
   <section id="research">
     <h2 class="sec-title" data-reveal data-i18n="sec_research"><!--__I18N_sec_research__--></h2>
-    <div class="item card" data-reveal data-i18n="res_intro"><!--__I18N_res_intro__--></div>
+    <div class="research-intro" data-reveal>
+      <p data-i18n="res_intro"><!--__I18N_res_intro__--></p>
+      <div class="research-metrics" aria-label="Research evidence">
+        <div><strong>2</strong><span data-i18n="res_m1"><!--__I18N_res_m1__--></span></div>
+        <div><strong>2</strong><span data-i18n="res_m2"><!--__I18N_res_m2__--></span></div>
+        <div><strong>EN/CN</strong><span data-i18n="res_m3"><!--__I18N_res_m3__--></span></div>
+      </div>
+    </div>
 
     <article class="paper" data-reveal>
       <div class="p-head">
@@ -203,7 +246,7 @@
 <button id="toTop" class="to-top" title="Back to top" aria-label="Back to top">↑</button>
 <div id="toast" class="toast" hidden></div>
 
-<script src="js/zh-i18n.js"></script>
-<script src="js/app.js"></script>
+<script src="js/zh-i18n.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>

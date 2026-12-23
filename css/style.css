@@ -41,6 +41,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 ::selection { background: var(--amber-wash); color: var(--amber-deep); }
+em, i { font-style: normal; font-weight: 700; }
 a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; transition: color .15s ease, text-decoration-color .15s ease; }
 a:hover { color: var(--amber-deep); text-decoration-color: var(--amber); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: var(--radius); }
@@ -123,7 +124,7 @@ img { max-width: 100%; }
   font-family: var(--font-display); font-size: 1.32rem; line-height: 1.6;
   color: rgba(239, 228, 204, .95); margin: 1.5rem 0 0; max-width: 33em;
 }
-.interests { margin: 1rem 0 0; color: rgba(239, 228, 204, .55); font-size: .92rem; font-style: italic; }
+.interests { margin: 1rem 0 0; color: rgba(239, 228, 204, .55); font-size: .92rem; font-style: normal; font-weight: 700; }
 .contact { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.8rem 0 0; }
 .chip {
   display: inline-block; padding: .38rem .85rem; border-radius: var(--radius);
@@ -196,7 +197,7 @@ section { margin-top: 4.2rem; }
 }
 .mi { font-size: .88rem; color: var(--ink-2); line-height: 1.5; }
 .mi .lab { font-family: var(--font-mono); font-size: .68rem; color: var(--ink-3); display: block; margin-bottom: .1rem; }
-.question { font-family: var(--font-display); font-style: italic; font-size: 1.18rem; line-height: 1.55; margin: 0 0 1.3rem; max-width: 36em; }
+.question { font-family: var(--font-display); font-style: normal; font-weight: 700; font-size: 1.18rem; line-height: 1.55; margin: 0 0 1.3rem; max-width: none; }
 .abstract { font-size: .96rem; color: var(--ink-2); line-height: 1.68; margin: 0 0 1.6rem; max-width: 46em; }
 
 /* 图版 */

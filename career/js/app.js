@@ -44,8 +44,8 @@
     });
     document.title =
       l === "zh"
-        ? "Shuhan WANG｜研究主页"
-        : "Shuhan WANG | Generative AI & Hiring — Agglomeration, Place-Based Policy";
+        ? "王姝涵｜产业研究、数据分析与数据产品"
+        : "Shuhan WANG | Industry Research, Data Analysis & Data Products";
     if (langBtn) langBtn.textContent = l === "zh" ? "EN" : "中文";
     setYear();
     try {

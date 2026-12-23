@@ -1,7 +1,7 @@
 {
  "nav_about": {
-  "en": "About",
-  "zh": "关于我"
+  "en": "Profile",
+  "zh": "个人定位"
  },
  "nav_education": {
   "en": "Education",
@@ -12,8 +12,8 @@
   "zh": "实践经历"
  },
  "nav_research": {
-  "en": "Research",
-  "zh": "研究"
+  "en": "Selected work",
+  "zh": "代表成果"
  },
  "nav_skills": {
   "en": "Skills",
@@ -23,53 +23,81 @@
   "en": "CV &amp; Contact",
   "zh": "简历与联系"
  },
+ "hero_availability": {
+  "en": "Available for full-time roles from Mar 2027",
+  "zh": "2027年3月起可考虑全职岗位"
+ },
  "h1": {
   "en": "Shuhan WANG",
   "zh": "王姝涵"
  },
  "hero_role": {
-  "en": "M.A. in Applied Economics (ECUST, exp. Mar 2027) · Job-seeking: Industry Research",
-  "zh": "应用经济学硕士（华东理工，2027.03 毕业）· 求职方向：产业研究"
+  "en": "M.A. Applied Economics · ECUST",
+  "zh": "应用经济学硕士 · 华东理工大学"
+ },
+ "hero_track": {
+  "en": "Industry research <span>·</span> Data analysis <span>·</span> Data products",
+  "zh": "产业研究 <span>·</span> 数据分析 <span>·</span> 数据产品"
  },
  "hero_int": {
-  "en": "Economic analysis meets applied AI — causal inference in Stata/Python · multi-country industry reports · AI-assisted product delivery",
-  "zh": "经济学分析 × AI 应用 —— Stata/Python 因果推断 · 多国产业报告 · AI 辅助产品交付"
- },
- "contact_email": {
-  "en": "✉ 20003003@mail.ecust.edu.cn",
-  "zh": "✉ 20003003@mail.ecust.edu.cn"
+  "en": "I turn public data into evidence—and evidence into decisions.",
+  "zh": "把公共数据转化为证据，把证据转化为决策。"
  },
  "dl_en": {
-  "en": "⬇ Resume (EN)",
-  "zh": "⬇ 简历（英文）"
+  "en": "↓ Resume (EN)",
+  "zh": "↓ 英文简历"
  },
  "dl_cn": {
-  "en": "⬇ Resume (Chinese)",
-  "zh": "⬇ 中文简历"
+  "en": "↓ Resume (中文)",
+  "zh": "↓ 中文简历"
  },
- "dl_cl": {
-  "en": "Cover Letter",
-  "zh": "求职信"
+ "view_work": {
+  "en": "View selected work →",
+  "zh": "查看代表成果 →"
+ },
+ "proof_gpa": {
+  "en": "M.A. GPA / 4.00",
+  "zh": "硕士绩点 / 4.00"
+ },
+ "proof_rr": {
+  "en": "R&amp;R research papers",
+  "zh": "修改再投稿研究论文"
  },
  "sec_about": {
-  "en": "About",
-  "zh": "关于我"
+  "en": "Profile",
+  "zh": "个人定位"
  },
  "about_1": {
-  "en": "<p style=\"margin:0\">I have experience in economic analysis training and industry research delivery: I have worked at the international department of China Economic Information Service under Xinhua News Agency and the AI department of the East China Branch of the China Academy of Information and Communications Technology (CAICT) on low-level data collection and organization, updating industry dynamic information, and writing industry research reports, using AI to assist in product page development.</p>",
-  "zh": "<p style=\"margin-top:0\">我兼具经济学的分析训练与产业研究的交付经验：曾在新华社旗下中国经济信息社国际事业部和信通院华东分院人工智能部进行底层数据搜集整理、产业动态信息更新、<span>产业研究报告撰写</span><span>等研究工作，并用 AI 辅助完成产品页面开发。</span></p>"
+  "en": "I work at the handoff from data to decisions: frame the question, build a usable evidence base, test what matters, and turn findings into reports or product-ready samples.",
+  "zh": "我的工作位于数据与决策的交界：界定问题、建立可用证据、检验关键结论，再把结果交付为报告或可直接使用的产品样例。"
+ },
+ "workflow_1": {
+  "en": "01 Frame",
+  "zh": "01 界定问题"
+ },
+ "workflow_2": {
+  "en": "02 Build",
+  "zh": "02 建立证据"
+ },
+ "workflow_3": {
+  "en": "03 Test",
+  "zh": "03 检验结论"
+ },
+ "workflow_4": {
+  "en": "04 Deliver",
+  "zh": "04 成果交付"
  },
  "s1": {
-  "en": "<b>Quantitative &amp; causal analysis</b><p class=\"desc\">Stata (DID / IV / event study / PSM / CSDID) · Python</p>",
-  "zh": "<b>量化与因果分析</b><p class=\"desc\">Stata（DID / IV / 事件研究 / PSM / CSDID）、Python。</p>"
+  "en": "<span class=\"strength-no\">01</span><b>Evidence &amp; analysis</b><p class=\"desc\">Stata and Python for causal estimation, panel analysis and reproducible data workflows.</p>",
+  "zh": "<span class=\"strength-no\">01</span><b>证据与分析</b><p class=\"desc\">用 Stata 与 Python开展因果估计、面板分析及可复现的数据工作流。</p>"
  },
  "s2": {
-  "en": "<b>Industry &amp; policy research</b><p class=\"desc\">Organization of multi-dimensional country-specific industry information</p><p class=\"desc\">Data collection for indicator systems</p><p class=\"desc\">Writing government special reports and white papers</p>",
-  "zh": "<b>产业与政策研究</b><p class=\"desc\">多维国别产业信息整理；指标体系数据搜集；政府专报与白皮书撰写。</p>"
+  "en": "<span class=\"strength-no\">02</span><b>Industry intelligence</b><p class=\"desc\">Country-industry reports, policy review, market indicators and official-data sourcing.</p>",
+  "zh": "<span class=\"strength-no\">02</span><b>产业情报</b><p class=\"desc\">国别产业报告、政策梳理、市场指标与官方数据来源核查。</p>"
  },
  "s3": {
-  "en": "<b>AI-assisted delivery</b><p class=\"desc\">Generative AI and prompt engineering</p><p class=\"desc\">Agent/Skill workflows</p><p class=\"desc\">AI-assisted product page development (HTML samples)</p>",
-  "zh": "<b>AI 辅助交付</b><p class=\"desc\">生成式AI与提示词工程、Agent/Skill 工作流；AI 辅助产品页面开发（HTML 样例）。</p>"
+  "en": "<span class=\"strength-no\">03</span><b>Applied delivery</b><p class=\"desc\">Bilingual reporting, structured databases and AI-assisted prototypes that are ready to use.</p>",
+  "zh": "<span class=\"strength-no\">03</span><b>应用交付</b><p class=\"desc\">中英双语报告、结构化数据库和可直接使用的 AI 辅助原型。</p>"
  },
  "sec_edu": {
   "en": "Education",
@@ -99,6 +127,14 @@
   "en": "<strong>Data Product Intern — International Department, China Economic Information Service (Xinhua News Agency)</strong><span class=\"when\">2026.06 – 2026.09</span>",
   "zh": "<strong>数据产品实习生 —— 中国经济信息社（新华社）·&nbsp; 国际事业部</strong><span class=\"when\">2026.06 – 2026.09</span>"
  },
+ "e1_summary": {
+  "en": "Built a country-industry evidence chain from public sources to report and product sample.",
+  "zh": "把公开来源中的国别产业证据，交付为研究报告、风险数据库与产品样例。"
+ },
+ "e1_output": {
+  "en": "Deliverables: country-industry reports · risk-product database · HTML sample",
+  "zh": "交付物：国别产业报告 · 风险产品数据库 · HTML 数据产品样例"
+ },
  "e1_b": {
   "en": "<li>Wrote multidimensional country <b>industry research reports</b></li><li>Built a <b>foundational database for country-specific risk assessment products</b></li><li>Retrieved and summarized country-specific industry trends to support data product updates</li><li>Generated HTML samples of data products (AI tool assistance)</li>",
   "zh": "<li>撰写多维<b>国别产业研究报告</b></li><li>构建<b>国别风险评估产品底层数据库</b></li><li>检索汇总国别产业动态，支撑数据产品更新</li><li>产出数据产品 HTML 样例 （AI 工具辅助搭建）</li>"
@@ -106,6 +142,14 @@
  "e2_head": {
   "en": "<strong>Industry Research Intern — AI Department, CAICT East China Branch</strong><span class=\"when\">2024.03 – 2024.07</span>",
   "zh": "<strong>产业研究实习生 —— 中国信通院华东分院 · 人工智能部</strong><span class=\"when\">2024.03 – 2024.07</span>"
+ },
+ "e2_summary": {
+  "en": "Turned AI-industry trends into public-facing analysis, terminology and policy records.",
+  "zh": "把 AI产业动态转化为公开研究、术语体系和政策成果记录。"
+ },
+ "e2_output": {
+  "en": "Deliverables: white-paper chapter · terminology handbook · policy report",
+  "zh": "交付物：白皮书章节 · 术语手册 · 政策成果报告"
  },
  "e2_b": {
   "en": "<li>Co-authored the intelligent-computing talent chapter of the <em>Huawei–CAICT White Paper</em> (tracking AI / large-model industry &amp; talent trends)</li><li>Drafted the data-infrastructure terminology of the <em>Shanghai New Infrastructure Handbook</em>; consolidated the Yangtze River Delta Digital Economy Work Plan (2023) outcomes report</li>",
@@ -115,6 +159,14 @@
   "en": "<strong>Research Assistant — Public Economic Governance Research Center, ECUST</strong><span class=\"when\">2024.09 – Present</span>",
   "zh": "<strong>研究助理 —— 华东理工大学公共经济治理研究中心</strong><span class=\"when\">2024.09 – 至今</span>"
  },
+ "e3_summary": {
+  "en": "Supported academic operations and maintained the center's public research presence.",
+  "zh": "支撑学术运营，并建设研究中心的公共研究展示与传播。"
+ },
+ "e3_output": {
+  "en": "Deliverables: academic forum coordination · website operations",
+  "zh": "交付物：学术论坛统筹 · 官网建设与维护"
+ },
  "e3_b": {
   "en": "<li>Coordinated an academic forum on Chinese modernization</li><li>Built and maintained the center's official website</li>",
   "zh": "<li>统筹协办中国式现代化学术论坛；建设并维护研究中心官方网站</li>"
@@ -123,21 +175,41 @@
   "en": "<strong>RootVocab Word-Root Trainer — Personal Project (AI-Assisted Development)</strong><span class=\"when\">2026 – Present</span>",
   "zh": "<strong>RootVocab 词根训练器 —— 个人项目（AI 辅助开发）</strong><span class=\"when\">2026 – 至今</span>"
  },
+ "e4_summary": {
+  "en": "Designed and shipped a 260-root learning product as a 0-to-1 personal build.",
+  "zh": "以0到1方式设计并交付一个覆盖260词根的学习产品。"
+ },
+ "e4_output": {
+  "en": "Deliverables: 260-root dataset · full-stack app · quality audit workflow",
+  "zh": "交付物：260词根数据集 · 全栈应用 · 内容质量审核流程"
+ },
  "e4_b": {
   "en": "<li>Built a word-root training app covering <b>260 word roots</b> from 0 to 1: requirements design, data modeling, and full-stack development (github.com/WangShuhan0918/rootvocab)</li><li>Quality iteration: machine comparison of AI-generated content against English etymology originals; iterative improvements driven by learning feedback</li>",
   "zh": "<li>从 0 到 1 构建<b>覆盖 260 个词根</b>的词根训练应用：需求设计、数据建模与全栈开发（github.com/WangShuhan0918/rootvocab）</li><li>质量迭代：将 AI 生成内容与英文词源学原始材料机器比对，基于学习反馈持续改进</li>"
  },
  "sec_research": {
-  "en": "Research",
-  "zh": "研究"
+  "en": "Selected research",
+  "zh": "代表研究"
  },
  "res_intro": {
-  "en": "<p style=\"margin:0\">Under the guidance of my supervisor, I completed the research process from data collection and model construction to thesis writing, producing two academic papers, which are now in the revision and resubmission stage.</p>",
-  "zh": "在导师指导下，我完成了从数据收集、模型构建到论文写作的完整研究流程，产出两篇学术论文，目前均处于修改再投稿阶段。"
+  "en": "My research practice is outcome-oriented: define the question, assemble the panel, test mechanisms, and make the identification strategy visible.",
+  "zh": "我的研究实践以问题和结果为中心：界定问题、建立面板、检验机制，并让识别策略和稳健性清晰可见。"
+ },
+ "res_m1": {
+  "en": "R&amp;R manuscripts",
+  "zh": "修改再投稿论文"
+ },
+ "res_m2": {
+  "en": "causal evidence designs",
+  "zh": "因果证据设计"
+ },
+ "res_m3": {
+  "en": "research delivery",
+  "zh": "中英研究交付"
  },
  "b_jrs": {
-  "en": "Revised &amp; Submitting · JRS",
-  "zh": "修改后在投 · JRS"
+  "en": "Revised &amp; Resubmitting · New Journal",
+  "zh": "修改再投 · 更换期刊"
  },
  "p1_t": {
   "en": "Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China",
@@ -224,8 +296,8 @@
   "zh": "<b>AI 应用</b><p class=\"desc\">生成式AI与提示词工程 · Agent/Skill 工作流 · AI 辅助页面开发（HTML）· 快速上手新工具</p>"
  },
  "sk4": {
-  "en": "<b>Writing</b><p class=\"desc\">Bilingual (EN/CN) research writing · 1 paper revised &amp; resubmit · 1 paper revised &amp; submitting</p>",
-  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 1 篇论文修改再审中 ·&nbsp; 1 篇论文修改后在投中</p>"
+  "en": "<b>Writing</b><p class=\"desc\">Bilingual EN/CN research writing · 2 papers in revision or resubmission</p>",
+  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 2篇论文分别处于修改再审或更换期刊再投阶段</p>"
  },
  "sec_docs": {
   "en": "CV &amp; Contact",
