@@ -6,6 +6,7 @@
 // 约定：结构改动才需重新 seed；日常文字修改只编辑 content.json（或经编辑台）。
 // ============================================================
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
@@ -160,6 +161,14 @@ export function render() {
     if (!html.includes(sentinel(k))) { console.warn('模板缺哨兵:', k); continue; }
     html = html.replace(sentinel(k), content[k].en ?? '');
   }
+  // 资产缓存戳：assets/... 的 href/src 自动加 ?v=<md5 前 8 位>。
+  // 文件内容变了 URL 就变，浏览器/CDN 强制拉新；换简历/图时无须手 bump ?v。
+  html = html.replace(/="(assets\/[^"?#]+)(\?v=[^"]*)?"/g, (m, path) => {
+    try {
+      const h = createHash('md5').update(readFileSync(join(ROOT, path))).digest('hex').slice(0, 8);
+      return `="${path}?v=${h}"`;
+    } catch { return m; }  // 文件缺失就保留原样，不卡构建
+  });
   writeFileSync(IDX, html);
   const entries = Object.entries(content).map(([k, v]) => {
     const en = v.zh ?? '';
