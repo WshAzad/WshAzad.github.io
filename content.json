@@ -5,7 +5,7 @@
  },
  "nav_research": {
   "en": "Research",
-  "zh": "研究"
+  "zh": "研究经历"
  },
  "nav_education": {
   "en": "Education",
@@ -25,7 +25,7 @@
  },
  "hero_dir": {
   "en": "For my doctorate I study whether generative AI widens or narrows entry into skilled work — measuring the knowledge, skills and experience thresholds employers advertise, and pairing posting data with fieldwork inside firms.",
-  "zh": "我的博士研究问：生成式 AI 会放宽还是收紧技术工作的入场门槛——测量雇主张榜要求的知识、技能与经验门槛，并把招聘面板数据与企业内部田野结合。"
+  "zh": "我的博士研究问：生成式 AI 会放宽还是收紧知识型工作的就业门槛？计划测度招聘信息中要求的知识、技能与经验门槛，并把招聘面板数据与企业田野调查结合。"
  },
  "hero_int": {
   "en": "generative AI &amp; labour markets · hiring requirements &amp; experience thresholds · task allocation &amp; verification · skill formation · computational social science · mixed methods",
@@ -52,16 +52,16 @@
   "zh": "拟题——生成式 AI 与招聘要求：任务配置、验证与入场"
  },
  "prog_t": {
-  "en": "Generative AI now performs cognitive tasks that job postings long assumed applicants bring with them. Does handing those tasks to machines widen entry for less experienced workers — or raise the expertise demanded of those who remain? My doctoral research follows advertised knowledge, skill and experience requirements across occupations before and after generative AI's arrival — and pairs the posting panel with fieldwork inside firms, because what is advertised and what is practised are two different things.",
-  "zh": "生成式 AI 已经接手了招聘启事默认求职者自带的认知任务。把这些任务交给机器，会为经验较浅的求职者放宽入场，还是抬高对留下的人的要求？我的博士研究追踪生成式 AI 到来前后、不同事前任务暴露度职业间，雇主张榜要求的知识、技能与经验如何变化——并把招聘面板与企业内部田野配对：因为启事上写的，与实际在做的，是两回事。"
+  "en": "Generative AI now performs cognitive tasks that job postings long assumed applicants bring with them. Does handing those tasks to machines widen entry for less experienced workers — or raise the expertise demanded of those who remain? My doctoral research follows advertised knowledge, skill and experience requirements across occupations before and after generative AI's arrival — and corroborates with fieldwork inside firms, because what is advertised and what is practised are two different things.",
+  "zh": "生成式 AI 已经接手了招聘启事默认求职者自带的认知任务。把这些任务交给机器，会为经验较浅的求职者放宽入场，还是抬高对留下的人的要求？我的博士研究追踪生成式 AI 到来前后、不同事前任务暴露度职业间，招聘信息要求的知识、技能与经验如何变化——并把企业田野调查与招聘信息配对，从企业内部组织形式的变化解释招聘市场的需求变化。"
  },
  "prog_m1t": {
   "en": "Requirements",
   "zh": "职业要求"
  },
  "prog_m1": {
-  "en": "Measure advertised knowledge, skill and task content across occupations with different pre-event exposure — dictionaries, supervised classifiers and language-model coding, validated against human-coded test sets on a rebuilt 2014–2026 postings panel (≈9 million ads).",
-  "zh": "在不同事前任务暴露度的职业间，测量启事所载的知识、技能与任务内容——词典、监督分类器与大模型编码并行，以人工编码测试集校验；样本覆盖 2014–2026 年招聘启事（约 900 万条）。"
+  "en": "Measure advertised knowledge, skill and task content across occupations with different pre-event exposure — dictionaries, supervised classifiers and language-model coding, validated against human-coded test sets.",
+  "zh": "在不同事前任务暴露度的职业间，测量启事所载的知识、技能与任务内容，计划用词典、监督分类器与大模型编码并行，以人工编码测试集校验。"
  },
  "prog_m2t": {
   "en": "Thresholds",
@@ -80,8 +80,8 @@
   "zh": "嵌入企业的时间线重建启事修订背后的带日期决策——部署配置、验证权限、新人培养与筛选规则——以区分「工作真的变了」与「筛选变了」。"
  },
  "prog_note": {
-  "en": "Proposed doctoral direction — a three-study design; the postings panel is being rebuilt from 2014–2026 postings. Full proposal available on request.",
-  "zh": "拟议博士方向——三研究设计；招聘面板正按 2014–2026 年启事重建。完整研究计划可索取。"
+  "en": "Proposed doctoral direction — a three-study design. Full proposal available on request.",
+  "zh": "拟议博士方向——三研究设计。完整研究计划可索取。"
  },
  "sec_research": {
   "en": "Research",
