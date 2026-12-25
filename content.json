@@ -53,7 +53,7 @@
  },
  "prog_t": {
   "en": "Generative AI now performs cognitive tasks that job postings long assumed applicants bring with them. Does handing those tasks to machines widen entry for less experienced workers — or raise the expertise demanded of those who remain? My doctoral research follows advertised knowledge, skill and experience requirements across occupations before and after generative AI's arrival — and corroborates with fieldwork inside firms, because what is advertised and what is practised are two different things.",
-  "zh": "生成式 AI 已经接手了招聘启事默认求职者自带的认知任务。把这些任务交给机器，会为经验较浅的求职者放宽入场，还是抬高对留下的人的要求？我的博士研究追踪生成式 AI 到来前后、不同事前任务暴露度职业间，招聘信息要求的知识、技能与经验如何变化——并把企业田野调查与招聘信息配对，从企业内部组织形式的变化解释招聘市场的需求变化。"
+  "zh": "当生成式 AI 接管原本需要专门技能的认知型任务时，招聘市场究竟是在“放宽新人入场”，还是在“拔高留存者的准线”？本研究计划跨生成式 AI 前后、按事前任务暴露度追踪招聘信息中的知识、技能与经验变迁，并将企业田野与岗位数据配对，以期穿透表层门槛波动，从组织重构与分工机制中回答招聘需求的演变逻辑。"
  },
  "prog_m1t": {
   "en": "Requirements",
@@ -81,11 +81,11 @@
  },
  "prog_note": {
   "en": "Proposed doctoral direction — a three-study design. Full proposal available on request.",
-  "zh": "拟议博士方向——三研究设计。完整研究计划可索取。"
+  "zh": "拟议的三项子研究：\n\n  招聘信息中知识技能与任务演变分析、经验门槛与岗位配对追踪、企业决策与案例重建\n。"
  },
  "sec_research": {
   "en": "Research",
-  "zh": "研究"
+  "zh": "研究经历"
  },
  "f_all": {
   "en": "All",
@@ -133,7 +133,7 @@
  },
  "p1_chanok": {
   "en": "<b>Policy tax preferences</b><span>−0.051***</span><small>significant — the dominant channel</small>",
-  "zh": "<b>政策税收优惠</b><span>−0.051***</span><small>显著 —— 主导渠道</small>"
+  "zh": "<b>税收优惠</b><span>−0.051***</span><small>显著 —— 主导渠道</small>"
  },
  "p1_chanvs": {
   "en": "vs",
@@ -141,7 +141,7 @@
  },
  "p1_chandim": {
   "en": "<b>Market agglomeration</b><span>0.032 (n.s.)</span><small>no effect — policy rent, not market clustering</small>",
-  "zh": "<b>市场集聚</b><span>0.032（不显著）</span><small>无效应 —— 政策租金，而非市场集聚</small>"
+  "zh": "<b>企业集聚</b><span>0.032（不显著）</span><small>无效应 —— 政策租金，而非市场集聚</small>"
  },
  "p1_key": {
   "en": "<li><b>−1.68%***</b> decline in county per-capita disposable income after zone establishment; robust in CSDID (−1.96%) and PSM (−1.96%).</li>\n          <li><b>Mediator — firm output growth:</b> zones raise above-scale enterprise output growth by <b>+7%***</b>; because attraction is tax-preference-led, fiscal spending flows more toward tax incentives targeting firms, compressing livelihood expenditures that benefit residents — the faster firm output grows, the lower residents' disposable income actually becomes.</li>\n          <li><b>Heterogeneity:</b> fiscal pressure amplifies the loss (high-pressure −8.64%*** vs low-pressure −1.18%*, ≈7×; none in capital cities); the effect concentrates in 2004–06 cleanup cohorts and high-growth counties, and is not a migrant-composition artifact.</li>",
@@ -153,11 +153,11 @@
  },
  "p2_t": {
   "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities",
-  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割 ↗"
+  "zh": "人口集聚与缺失的消费红利：排斥性城市化与中国城市的户籍分割"
  },
  "p2_meta": {
   "en": "<div class=\"mi\"><span class=\"lab\">data</span>226 cities south of the Hu Line, 2003–2022 (3,131 obs) + CHFS 2017/2019 (19,417 households)</div><div class=\"mi\"><span class=\"lab\">design</span>TWFE · IV (1820 historical density) · quadratic · 4 hukou-group regressions</div>",
-  "zh": "<div><span class=\"lab\">数据</span>胡焕庸线以南 226 市，2003–2022（3,131 观测）＋ CHFS 2017/2019（19,417 户家庭）</div><div><span class=\"lab\">设计</span>TWFE · IV（1820 历史密度）· 二次型 · 四户籍组回归</div>"
+  "zh": "<div><span class=\"lab\">数据</span>胡焕庸线以南 226 市，2003–2022（3,131 观测）＋ CHFS 2017/2019（19,417 户家庭）</div><div><br></div><div><br></div><div>TWFE · 二次型 · 四户籍组回归</div>"
  },
  "p2_q": {
   "en": "Population Agglomeration is a production engine but not automatically a consumption engine: cities have integrated migrants into <em>production</em>\n          while leaving them outside the arrangements that turn urban location into <em>consumption</em>.",
@@ -204,8 +204,8 @@
   "zh": "区域发展：光污染的制造者与承受者"
  },
  "icm_desc": {
-  "en": "Modeling-competition paper on who creates and who absorbs light pollution in regional development; responsible for framework design, interpretation, and English writing (2011–2019 city panel).",
-  "zh": "建模竞赛论文：区域发展既是光污染的制造者也是承受者。负责研究框架搭建、结果解释与英文撰写（2011–2019 地级市面板）。"
+  "en": "ICM 2023 Meritorious Winner paper on the two-way relationship between regional development and light pollution risk: development creates light pollution, which in turn constrains agriculture, population flow, and residents' quality of life. Scored risk on a 0–100 scale (80–100 high, 50–80 medium, below 50 low) across four region types, and tested three intervention strategies — night-light curfew, green coverage, urban–rural integration — showing all three reduce risk, with urban–rural integration most effective in urban communities.",
+  "zh": "ICM 2023 特等奖提名论文：区域发展与光污染风险的双向关系——经济发展制造光污染，光污染反过来约束农业、人口流动与居民生活质量。以 0–100 分评估四类区域（保护区 / 乡村 / 郊区 / 城市社区）的风险等级，并检验三种干预策略（夜间限光、绿化率提升、城乡融合）——三者均降低风险，其中城乡融合对城市社区最有效。"
  },
  "sec_edu": {
   "en": "Education",
@@ -274,5 +274,13 @@
  "footer": {
   "en": "© <span id=\"year\">2026</span> Shuhan Wang · Built with plain HTML/CSS/JS · <a href=\"#top\">Back to top ↑</a>",
   "zh": "© <span id=\"year\">2026</span> Shuhan Wang · 纯 HTML/CSS/JS 构建 · <a href=\"#top\">回到顶部 ↑</a>"
+ },
+ "icm_meta": {
+  "en": "<div class=\"mi\"><span class=\"lab\">data</span>326 cities · 2011–2019</div><div class=\"mi\"><span class=\"lab\">method</span>entropy-weighted TOPSIS + AHP</div>",
+  "zh": "<div class=\"mi\"><span class=\"lab\">数据</span>326 城市 · 2011–2019</div><div class=\"mi\"><span class=\"lab\">方法</span>熵权-TOPSIS + AHP</div>"
+ },
+ "icm_link": {
+  "en": "↓ Paper (PDF)",
+  "zh": "↓ 论文 PDF"
  }
 }
