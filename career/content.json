@@ -296,8 +296,8 @@
   "zh": "<b>AI 应用</b><p class=\"desc\">生成式AI与提示词工程 · Agent/Skill 工作流 · AI 辅助页面开发（HTML）· 快速上手新工具</p>"
  },
  "sk4": {
-  "en": "<b>Writing</b><p class=\"desc\">Bilingual EN/CN research writing · one paper under review after revision, one working paper</p>",
-  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 1篇返修后审稿中，1篇工作论文</p>"
+  "en": "<b>Writing</b><p class=\"desc\">Bilingual EN/CN research writing · one paper under review after revision, one revised and under submission</p>",
+  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 1篇返修后审稿中，1篇修改后在投</p>"
  },
  "sec_docs": {
   "en": "CV &amp; Contact",
