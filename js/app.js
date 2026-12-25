@@ -18,6 +18,7 @@
 
   /* ---------- 1. 语言切换 ---------- */
   const langBtn = $("#langToggle");
+  const cvChip = $("#cvChip");
   const normLang = (l) => (l === "zh" || l === "en" ? l : null);
   let lang =
     normLang(new URLSearchParams(location.search).get("lang")) ||
@@ -47,6 +48,7 @@
         ? "Shuhan WANG｜研究主页"
         : "Shuhan WANG | Generative AI & Hiring — Agglomeration, Place-Based Policy";
     if (langBtn) langBtn.textContent = l === "zh" ? "EN" : "中文";
+    if (cvChip) cvChip.href = l === "zh" ? cvChip.dataset.hrefZh : cvChip.dataset.hrefEn;
     setYear();
     try {
       sessionStorage.setItem("lang", l);
