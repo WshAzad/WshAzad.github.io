@@ -2,8 +2,10 @@
 // ============================================================
 // publish-cv.mjs — 研究主页「⬇ CV (PDF)」自动同步（学术 CV 专用小链路）
 //
-//   源：  ~/Desktop/CV/CV_Shuhan WANG.pdf   （.tex 在编辑器保存时已编译）
-//   上线：https://wshazad.github.io/assets/CV_Wang_Shuhan.pdf   ← 站点文件名固定，外链不破
+//   中英文两份学术简历成对，CV_KEY 切换：
+//     CV_KEY=en（默认） 源 ~/Desktop/CV/CV_Shuhan WANG.pdf       → assets/CV_Wang_Shuhan.pdf
+//     CV_KEY=cn          源 ~/Desktop/CV/CV_Shuhan_WANG_CN.pdf   → assets/CV_Wang_Shuhan_CN.pdf
+//   上线路径站点文件名固定，外链不破；?v=<内容哈希> 破缓存由 build.mjs render() 自动算，这里只负责把 PDF 同步过去。
 //
 //   一条命令走完 7 步：
 //     1) 等 PDF 写完（latexmk 写一半的 PDF 不上线）
@@ -15,7 +17,8 @@
 //     7) 轮询线上 md5，确认 GitHub Pages 真的换掉了旧文件
 //
 //   用法：
-//     node tools/publish-cv.mjs              # 全流程（人跑，会打印每一步）
+//     node tools/publish-cv.mjs              # 全流程（人跑，会打印每一步），默认 CV_KEY=en
+//     CV_KEY=cn node tools/publish-cv.mjs    # 搞中文简历（同上套路，指向 CV_Shuhan_WANG_CN）
 //     node tools/publish-cv.mjs --dry-run    # 只演一遍，不写不推
 //     node tools/publish-cv.mjs --compile    # 先让脚本跑一次 latexmk
 //     node tools/publish-cv.mjs --no-push    # 本地留痕，先不上线
@@ -74,12 +77,31 @@ const CV = process.env.CV_DIR || join(homedir(), "Desktop", "CV"); // 简历源�
 const PAGES = "https://wshazad.github.io";
 const REMOTE = { name: "origin", branch: "main" };
 
-const SRC = {
-  tex: join(CV, "CV_Shuhan WANG.tex"),
-  pdf: join(CV, "CV_Shuhan WANG.pdf"),
+// 学术简历：中英文成对。CV_KEY=en（默认，管英文，保持原行为）；=cn 搞中文。
+// 文件名映射（桌面源文件 → 站点公开路径）集中在这里，换名只动这一处。
+const CVS = {
+  en: {
+    tex: "CV_Shuhan WANG.tex",
+    pdf: "CV_Shuhan WANG.pdf",
+    dst: "assets/CV_Wang_Shuhan.pdf", // 站点公开路径（保持旧名，已有外链不破）
+    link: "CV_Wang_Shuhan.pdf", // 下载链接里出现的形式
+  },
+  cn: {
+    tex: "CV_Shuhan_WANG_CN.tex",
+    pdf: "CV_Shuhan_WANG_CN.pdf",
+    dst: "assets/CV_Wang_Shuhan_CN.pdf",
+    link: "CV_Wang_Shuhan_CN.pdf",
+  },
 };
-const DST = "assets/CV_Wang_Shuhan.pdf"; // 站点上的公开路径（保持旧名，已有外链不破）
-const LINK_NAME = "CV_Wang_Shuhan.pdf"; // 链接里出现的形式
+const CV_KEY = process.env.CV_KEY || "en";
+const CVDEF = CVS[CV_KEY];
+if (!CVDEF) {
+  console.error(`✗ CV_KEY 必须是 en 或 cn（当前 "${CV_KEY}"）—— launchd 里别漏了 CV_KEY=en`);
+  process.exit(1);
+}
+const SRC = { tex: join(CV, CVDEF.tex), pdf: join(CV, CVDEF.pdf) };
+const DST = CVDEF.dst;
+const LINK_NAME = CVDEF.link;
 // ?v= 落点：模板是结构源，content.json 只放文案；index.html/zh-i18n.js 由 build 生成
 const TEXT_SRC = ["content.json", "tools/template.html"];
 const TEXT_GEN = ["index.html", "js/zh-i18n.js"];
