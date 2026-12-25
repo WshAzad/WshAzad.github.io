@@ -60,8 +60,8 @@
   "zh": "硕士绩点 / 4.00"
  },
  "proof_rr": {
-  "en": "R&amp;R research papers",
-  "zh": "修改再投稿研究论文"
+  "en": "Under Review research papers",
+  "zh": "审稿中研究论文"
  },
  "sec_about": {
   "en": "Profile",
@@ -196,8 +196,8 @@
   "zh": "我的研究实践以问题和结果为中心：界定问题、建立面板、检验机制，并让识别策略和稳健性清晰可见。"
  },
  "res_m1": {
-  "en": "R&amp;R manuscripts",
-  "zh": "修改再投稿论文"
+  "en": "Under Review manuscripts",
+  "zh": "审稿中论文"
  },
  "res_m2": {
   "en": "causal evidence designs",
@@ -208,8 +208,8 @@
   "zh": "中英研究交付"
  },
  "b_jrs": {
-  "en": "Revised &amp; Resubmitting · New Journal",
-  "zh": "修改再投 · 更换期刊"
+  "en": "Working Paper",
+  "zh": "工作论文"
  },
  "p1_t": {
   "en": "Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China",
@@ -240,8 +240,8 @@
   "zh": "<li><b>−1.68%***</b>：设立开发区使县域人均可支配收入显著下降；CSDID（−1.96%）与 PSM（−1.96%）稳健。</li><li><b>中介 —— 企业产出增长：</b>开发区使规上企业产出增长提高 <b>+7%***</b>；由于吸引为税收优惠主导，财政支出更多流向针对企业的税收优惠，压缩了有利于居民的民生性支出——企业产出增长越快，居民可支配收入反而越低。</li><li><b>异质性：</b>财政压力放大损失（高压力县 −8.64%*** vs 低压力县 −1.18%*，约 7 倍；省会城市无显著效应）；负效应集中于 2004–2006 清理期设区县与高增长县，且不是由于移民家庭收入低的结构性因素所致。</li>"
  },
  "b_hssc": {
-  "en": "R&amp;R · HSSC",
-  "zh": "修改再审 · HSSC"
+  "en": "Under Review after Major Revision · HSSC",
+  "zh": "重大修改后已返修，审稿中 · HSSC"
  },
  "p2_t": {
   "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities",
@@ -296,8 +296,8 @@
   "zh": "<b>AI 应用</b><p class=\"desc\">生成式AI与提示词工程 · Agent/Skill 工作流 · AI 辅助页面开发（HTML）· 快速上手新工具</p>"
  },
  "sk4": {
-  "en": "<b>Writing</b><p class=\"desc\">Bilingual EN/CN research writing · 2 papers in revision or resubmission</p>",
-  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 2篇论文分别处于修改再审或更换期刊再投阶段</p>"
+  "en": "<b>Writing</b><p class=\"desc\">Bilingual EN/CN research writing · one paper under review after revision, one working paper</p>",
+  "zh": "<b>写作</b><p class=\"desc\">中英双语研究写作 · 1篇返修后审稿中，1篇工作论文</p>"
  },
  "sec_docs": {
   "en": "CV &amp; Contact",

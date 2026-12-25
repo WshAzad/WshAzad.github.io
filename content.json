@@ -36,8 +36,8 @@
   "zh": "⬇ 下载简历 (PDF)"
  },
  "st_rr": {
-  "en": "R&amp;R Papers",
-  "zh": "期刊修改中"
+  "en": "Research Papers",
+  "zh": "研究论文"
  },
  "st_gpa": {
   "en": "M.A. GPA",
@@ -92,16 +92,16 @@
   "zh": "全部"
  },
  "f_rr": {
-  "en": "Peer Revision",
-  "zh": "修改再审中"
+  "en": "Research Papers",
+  "zh": "研究论文"
  },
  "f_award": {
   "en": "Competition",
   "zh": "竞赛论文"
  },
  "b_jrs": {
-  "en": "Revised &amp; Submitting · JRS",
-  "zh": "修改后在投 · JRS"
+  "en": "Working Paper",
+  "zh": "工作论文"
  },
  "p1_t": {
   "en": "Development Zone Policies, Industrial Agglomeration, and Household Income: Evidence from China",
@@ -148,8 +148,8 @@
   "zh": "<li><b>−1.68%***</b>：设立开发区使县域人均可支配收入显著下降；CSDID（−1.96%）与 PSM（−1.96%）稳健。</li><li><b>中介 —— 企业产出增长：</b>开发区使规上企业产出增长提高 <b>+7%***</b>；由于吸引为税收优惠主导，财政支出更多流向针对企业的税收优惠，压缩了有利于居民的民生性支出——企业产出增长越快，居民可支配收入反而越低。</li><li><b>异质性：</b>财政压力放大损失（高压力县 −8.64%*** vs 低压力县 −1.18%*，约 7 倍；省会城市无显著效应）；负效应集中于 2004–2006 清理期设区县与高增长县，且非移民机械构成所致。</li>"
  },
  "b_hssc": {
-  "en": "R&amp;R · HSSC",
-  "zh": "修改再审 · HSSC"
+  "en": "Under Review after Major Revision · HSSC",
+  "zh": "重大修改后已返修，审稿中 · HSSC"
  },
  "p2_t": {
   "en": "Population Agglomeration and the Missing Consumption Dividend: Exclusionary Urbanization and Hukou Segmentation in Chinese Cities",
