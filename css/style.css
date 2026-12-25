@@ -133,6 +133,8 @@ img { max-width: 100%; }
   transition: border-color .15s ease, color .15s ease, background .15s ease;
 }
 .chip:hover { border-color: var(--amber-bright); color: var(--amber-bright); background: rgba(217, 160, 91, .08); text-decoration: none; }
+.chip.solid { background: var(--amber); border-color: var(--amber); color: #fff; font-weight: 700; padding: .55rem 1.15rem; margin-top: .9rem; }
+.chip.solid:hover { background: var(--amber-deep); border-color: var(--amber-deep); color: #fff; }
 .factline {
   display: flex; margin-top: 2.2rem; max-width: 34em;
   border-top: 1px solid rgba(239, 228, 204, .2);
