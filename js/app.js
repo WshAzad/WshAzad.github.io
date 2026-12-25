@@ -1,6 +1,6 @@
 /* =====================================================================
    Shuhan WANG — personal homepage interactions
-   1. 语言切换 (EN / 中文; 默认英文, ?lang=zh 或本标签页内记住)
+   1. 语言切换 (EN / 中文; 默认中文, ?lang=en 或本标签页内记住)
    2. 阅读进度条 + 导航小节高亮
    3. 一次性的滚动显现 (IntersectionObserver)
    4. 论文筛选 (All / R&R / Working Paper / Competition)
@@ -22,7 +22,7 @@
   let lang =
     normLang(new URLSearchParams(location.search).get("lang")) ||
     normLang(sessionStorage.getItem("lang")) ||
-    "en";
+    "zh";
   try {
     localStorage.removeItem("lang");
   } catch {}

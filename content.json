@@ -1,7 +1,7 @@
 {
  "nav_program": {
   "en": "Doctoral",
-  "zh": "博士计划"
+  "zh": "拟在博士阶段研究"
  },
  "nav_research": {
   "en": "Research",
@@ -57,11 +57,11 @@
  },
  "prog_m1t": {
   "en": "Requirements",
-  "zh": "要求内容"
+  "zh": "职业要求"
  },
  "prog_m1": {
   "en": "Measure advertised knowledge, skill and task content across occupations with different pre-event exposure — dictionaries, supervised classifiers and language-model coding, validated against human-coded test sets on a rebuilt 2014–2026 postings panel (≈9 million ads).",
-  "zh": "在不同事前任务暴露度的职业间，测量启事所载的知识、技能与任务内容——词典、监督分类器与大模型编码并行，以人工编码测试集校验；数据为重建的 2014–2026 招聘面板（约 900 万条）。"
+  "zh": "在不同事前任务暴露度的职业间，测量启事所载的知识、技能与任务内容——词典、监督分类器与大模型编码并行，以人工编码测试集校验；样本覆盖 2014–2026 年招聘启事（约 900 万条）。"
  },
  "prog_m2t": {
   "en": "Thresholds",
@@ -80,8 +80,8 @@
   "zh": "嵌入企业的时间线重建启事修订背后的带日期决策——部署配置、验证权限、新人培养与筛选规则——以区分「工作真的变了」与「筛选变了」。"
  },
  "prog_note": {
-  "en": "Proposed doctoral direction — a three-study design; the postings panel is being rebuilt on 2014–2026 data. Full proposal available on request.",
-  "zh": "拟议博士方向——三研究设计；招聘面板正基于 2014–2026 数据重建。完整研究计划可索取。"
+  "en": "Proposed doctoral direction — a three-study design; the postings panel is being rebuilt from 2014–2026 postings. Full proposal available on request.",
+  "zh": "拟议博士方向——三研究设计；招聘面板正按 2014–2026 年启事重建。完整研究计划可索取。"
  },
  "sec_research": {
   "en": "Research",
@@ -193,7 +193,7 @@
  },
  "p2_key": {
   "en": "<li><b>Macro pattern:</b>&nbsp;population agglomeration–household consumption is an inverted U (turning point ≈ 256 people/km²; 74.2% of city-years on the downward segment); linear estimate −0.120%, amplified to <b>−0.694***</b> when density is instrumented by 1820 historical density.</li>\n          <li><b>City-level moderation:</b> the negative density effect strengthens where net in-migrant shares are higher (density × in-migrant share −0.075***) — the institutional imprint of exclusion.</li>",
-  "zh": "<li><b>宏观规律：</b>密度–消费呈倒 U（拐点 ≈256 人/km²；74.2% 城市-年在下行段）；线性估计 −0.120%，以 1820 年历史密度为工具变量后放大至 <b>−0.694***</b>。</li><li><b>城市层调节：</b>净流入人口占比越高，密度的负效应越强（密度×移民占比 −0.075***）——排斥在城市层面的制度印记。</li>"
+  "zh": "<li><b>宏观规律：</b>密度–消费呈倒 U（拐点 ≈256 人/km²；74.2% 城市-年在下行段）；线性估计 −0.120%，以 1820 年历史密度为工具变量后放大至 <b>−0.694***</b>。</li><li><b>城市层调节：</b>净流入人口占比越高，密度的负效应越强（密度×移民占比 −0.075***）——户籍制度约束在城市层面的印记。</li>"
  },
  "b_icm": {
   "en": "ICM 2023 · Meritorious Winner (Top 13%)",

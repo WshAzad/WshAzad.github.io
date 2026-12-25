@@ -46,7 +46,7 @@ a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--
 a:hover { color: var(--amber-deep); text-decoration-color: var(--amber); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: var(--radius); }
 img { max-width: 100%; }
-.figs img { width: 100%; height: auto; display: block; }
+.figs img { width: 100%; height: auto; object-fit: contain; display: block; }
 .wrap { max-width: var(--wrap-max); margin: 0 auto; padding: 0 1.4rem 3rem; }
 
 /* ============ 顶部导航（首屏上透明深色，滚过后转白） ============ */
@@ -203,7 +203,7 @@ section { margin-top: 4.2rem; }
 /* 图版 */
 .figs { display: grid; gap: 1.1rem; margin: 0 0 1.6rem; }
 .figs.two { grid-template-columns: 1fr 1fr; }
-.figs figure { margin: 0; background: var(--plate); border: 1px solid var(--rule-strong); padding: .6rem .6rem .55rem; }
+.figs figure { margin: 0; background: var(--plate); border: 1px solid var(--rule-strong); padding: .6rem .6rem .55rem; align-self: start; }
 .figs figcaption { font-size: .85rem; color: var(--ink-2); line-height: 1.52; padding-top: .5rem; }
 .figs figcaption strong { color: var(--ink); }
 
